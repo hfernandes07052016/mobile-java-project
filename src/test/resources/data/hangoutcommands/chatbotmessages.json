@@ -1,0 +1,4049 @@
+[
+  {
+    "type": "MESSAGE_WELLCOME",
+    "messages": {
+      "texts":  [
+        "string, que bom que vc voltou",
+        "string, que bom ter vc aqui com a gente",
+        "Olá, string",
+        "Oi, string",
+        "Oi",
+        "Olá"
+      ],
+      "variations": {
+        "texts": [
+          "A minha missão é tornar a sua vida mais fácil",
+          "Minha motivação é te ajudar",
+          "É prá já! E como eu posso te ajudar string?",
+          "Estou aqui para facilitar a sua vida",
+          "Eu sou a assistente virtual Orbie tô aqui pra facilitar o seu dia a dia."
+        ],
+        "image": "https://clarabucketprd.file.core.windows.net/static/orbi.png?st=2000-05-05T17%3A05%3A00Z&se=3000-05-05T17%3A05%3A00Z&sp=r&sv=2018-03-28&sr=f&sig=HWxs6DUuVg%2BQ1l2KfRHtTIWu8qM6Nf9OnJXqjPG0axQ%3D"
+      },
+      "menu": {
+        "texts": [
+          "Como eu posso ajudar?",
+          "Vamos lá! E como eu posso te ajudar?"
+        ],
+        "variations": [
+          "Uma dica: se precisar voltar para cá é só digitar “menu” "
+        ],
+        "buttons": [
+          "Tirar uma dúvida!",
+          "Reportar um Erro!",
+          "Como funciona a Conta Orbi?"
+        ]
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_HELP",
+    "messages": {
+      "texts": [
+        "Beleza! Estamos aqui para tirar dúvidas sobre a conta digital do Orbi Bank \uD83D\uDE80"
+      ],
+      "variations": {
+        "texts": [
+          "\uD83D\uDCA1Fica a dica: Pergunte de forma objetiva, tá? Ex.: Como uso o cartão virtual?"
+        ]
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_HELP_DICAS",
+    "messages": {
+      "texts": [
+        "Pergunte de forma objetiva. Ex.: Como vejo o meu extrato?"
+      ],
+      "variations": {
+        "texts": [
+          "Fica a dica: Pegunte de forma objetiva. Ex.: Como uso o cartão virtual?"
+        ]
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_HELP_BACK_MENU",
+    "messages": {
+      "texts": [
+        "String, infelizmente não conseguimos entender a sua pergunta \uD83D\uDE15"
+      ],
+      "variations": {
+        "texts": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_HELP_BACK_MENU_CALL",
+    "messages": {
+      "texts": [
+        "String, infelizmente não conseguimos entender ou não temos uma resposta para a sua dúvida \uD83D\uDE15"
+      ],
+      "variations": {
+        "texts": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_HELP_RETURN",
+    "messages": {
+      "texts": [],
+      "awaits":[
+        "Muito bem! Só um momentinho..."
+      ],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [
+          "Essa resposta foi útil para vc?"
+        ],
+        "variations": [],
+        "buttons": [
+          "Sim, era isso!",
+          "Infelizmente não :("
+        ]
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_EVALUATION",
+    "messages": {
+      "texts": [],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [
+          "Essa resposta foi útil para vc?"
+        ],
+        "variations": [],
+        "buttons": [
+          "Sim, era isso!",
+          "Infelizmente não :("
+        ]
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_HELP_CLOSURE",
+    "messages": {
+      "texts": [
+        "Oba! É sempre bom poder ajudar!"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [
+          "string, posso ajudar em mais alguma coisa?"
+        ],
+        "variations": [],
+        "buttons": [
+          "Sim, por favor!",
+          "Não, era só isso."
+        ]
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_EVALUATION_MENU_YES",
+    "messages": {
+      "texts": [
+        "Oba! É sempre bom poder ajudar!"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [
+          "Como eu posso ajudar?",
+          "Vamos lá! E como eu posso te ajudar?"
+        ],
+        "variations": [
+          "Uma dica: se precisar voltar para cá é só digitar “menu” "
+        ],
+        "buttons": [
+          "Tirar uma dúvida!",
+          "Reportar um Erro!",
+          "Como funciona a Conta Orbi?"
+        ]
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_EVALUATION_MENU_NO",
+    "messages": {
+      "texts": [
+        "string, conte comigo sempre que precisar. É só me dar um “oi”"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [
+          "Um abraço"
+        ],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_EVALUATION_MENU",
+    "messages": {
+      "texts": [
+        "Aí vai uma dica: sempre que precisar voltar para cá é só digitar “menu” \uD83D\uDE09"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [
+          "Um abraço"
+        ],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_EVALUATION_NO",
+    "messages": {
+      "texts": [
+        "Puxa! Desculpa não conseguir ajudar"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [
+          "Vc quer que chame um de nossos atendentes para ajudar?"
+        ],
+        "variations": [],
+        "buttons": [
+          "Sim, por favor!",
+          "Não precisa."
+        ]
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_EVALUATION_HELP",
+    "messages": {
+      "texts": [
+        "string, nesse momento todos os nossos atendentes estão ocupados"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [
+          "Vou te pedir para aguardar uns minutinhos e solicitar novamente o atendimento"
+        ],
+        "variations": [],
+        "buttons": [
+          "Solicitar novamente.",
+          "Tento mais tarde."
+        ]
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_EVALUATION_RESPONSE",
+    "messages": {
+      "texts": [
+        "Vc gostaria de dar uma sugestão?"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [
+          "A sua resposta vai me ajudar a aprender cada vez mais."
+        ],
+        "variations": [],
+        "buttons": [
+          "Quero dar uma sugestão!",
+          "Agora não ;)"
+        ]
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_EVALUATION_SUGGESTION",
+    "messages": {
+      "texts": [],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [
+          "A sua resposta vai me ajudar a aprender cada vez mais."
+        ],
+        "variations": [],
+        "buttons": [
+          "Quero dar uma sugestão!",
+          "Agora não ;)"
+        ]
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_EVALUATION_SUGGESTION_RESPONSE",
+    "messages": {
+      "texts": [
+        "Obrigada pela sugestão!"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [
+          "string, posso ajudar em mais alguma coisa?"
+        ],
+        "variations": [],
+        "buttons": [
+          "Sim, por favor!",
+          "Não, era só isso."
+        ]
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_EVALUATION_SUGGESTION_NO",
+    "messages": {
+      "texts": [],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [
+          "string, posso ajudar em mais alguma coisa?"
+        ],
+        "variations": [],
+        "buttons": [
+          "Sim, por favor!",
+          "Não, era só isso."
+        ]
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ACCOUNT_CARD_DEBIT",
+    "messages": {
+      "texts": [
+        "string, a conta *Orbi* é uma *conta digital* na modalidade *pré-paga.*&#10;&#10;Vc *gera um boleto com o valor desejado, efetua o pagamento e o valor entra na sua conta.*&#10;&#10;*Para fazer compras* em sites ou aplicativos, *vc deve utilizar o Cartão Virtual da Conta.*&#10;&#10;Você *seleciona o produto normalmente* e na hora de *efetuar o pagamento,* deve selecionar a opção *cartão de crédito.*&#10;&#10;*O valor* da sua compra *é debitado diretamente do saldo* da sua conta Orbi.&#10;&#10;O uso do *Cartão Virtual da Conta não gera fatura* ou cobranças futuras.&#10;&#10;Vc pode conferir as suas compras *no extrato da conta.*"
+      ],
+      "awaits": [],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ACCOUNT_CARD_CREDIT_LIMIT",
+    "messages": {
+      "texts": [
+        "string, a conta *Orbi* é uma *conta digital* na modalidade *pré-paga.*&#10;&#10;O *seu limite de compra é o saldo disponível na conta* Orbi.&#10;&#10;Vc faz o seu *limite de compras adicionando saldo*"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ACCOUNT_WITHDRAW_CASH",
+    "messages": {
+      "texts": [
+        "string, neste momento *não é possível fazer saques em dinheiro* da conta Orbi.&#10;&#10;&#128161; *Dica:* vc pode *fazer um Pix para outra conta com saque disponível* &#128521;"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ENABLE_VIRTUAL_CARD",
+    "messages": {
+      "texts": [
+        "Para *habilitar o cartão virtual* da conta Orbi acesse a seção *“Cartões”* e selecione *“Ativar cartão”.*&#10;&#10;*Viu como é simples?* Agora vc *pode fazer as suas compras pela internet usando o saldo da sua conta* Orbi.&#10;&#10;&#128073; Importante: o *seu limite de compra é o saldo disponível na conta* Orbi."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_LOCK_VIRTUAL_CARD",
+    "messages": {
+      "texts": [
+        "string, vc *pode bloquear* o seu cartão virtual a *qualquer momento!*&#10;&#10;*Para bloquear o seu cartão virtual Orbi:* acesse a seção *“Cartões”* e *selecione a imagem do cartão* que vc deseja bloquear.&#10;&#10;Depois basta *ativar a opção “Bloqueio temporário”.*&#10;&#10;Quando *quiser utilizar o cartão é só* voltar na seção *“Cartões”* e *reativar* o cartão virtual."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_VIRTUAL_CARD",
+    "messages": {
+      "texts": [
+        "string, *cartão virtual* é um cartão *confiável e prático* para *uso exclusivo* em *transações em sites de compras, apps e serviços on-line* diversos.&#10;&#10;&#128073; *Importante:* o *cartão virtual fica no app* e vc faz *compras exclusivamente pela internet.*"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_INVOICE_DELAY",
+    "messages": {
+      "texts": [
+        "string, *não se preocupe.* Vc poderá *seguir utilizando* o saldo da *sua conta Orbi para compras* com o cartão virtual Orbi e *para transferências.*&#10;&#10;*Apenas o* cartão de crédito *Meu Cartão ficará bloqueado* por atraso."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_INVOICE_DELAY",
+    "messages": {
+      "texts": [
+        "string, *não se preocupe.* Vc poderá *seguir utilizando* o saldo da *sua conta Orbi para compras* com o cartão virtual Orbi e *para transferências.*&#10;&#10;*Apenas o* cartão de crédito *Meu Cartão ficará bloqueado* por atraso."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_DELETE_VIRTUAL_CARD",
+    "messages": {
+      "texts": [
+        "string, para *voltar a comprar com o cartão Orbi* basta *gerar um novo cartão virtual.*&#10;&#10;As *compras feitas com o* cartão de crédito *Meu Cartão seguem na sua fatura* e as compras feitas com o *cartão Orbi podem ser conferidas no extrato* da conta.&#10;&#10;&#128073; *Importante: serviços por assinatura* (app de streaming, sites de notícias, etc) *poderão ser suspensos* devido a falta de pagamento."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_PHYSICAL_CARD",
+    "messages": {
+      "texts": [
+        "string, a conta Orbi *não possui cartão físico.*&#10;&#10;É uma conta na *modalidade pré-paga.*&#10;&#10;Vc *adiciona dinheiro e usa um cartão de crédito virtual* para fazer suas *compras em sites ou pagamentos em aplicativos.*&#10;&#10;O *seu limite de compra é o saldo disponível na conta* Orbi."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_VIRTUAL_CARD_PURCHASES",
+    "messages": {
+      "texts": [
+        "string, para *utilizar o seu cartão virtual Orbi:* acesse a seção *“Cartões”* e depois *selecione a imagem do cartão para visualizar* as informações de: *número do cartão, titular do cartão, validade e CVV.*&#10;&#10;Agora é só *fazer as suas compras* &#127873;&#127881;&#10;&#10;*Importante:*&#10;&#128717; Com o *cartão virtual* Orbi vc pode *comprar no site* da sua loja favorita ou *fazer pagamentos em aplicativos.*&#10;&#10;&#128176;O seu *limite de compra* é o *seu saldo disponível na conta* Orbi;&#10;&#10;&#128273; *Não é preciso informar* nenhuma *senha de cartão no momento da compra;*&#10;&#10;&#128274; Vc pode *bloquear o seu cartão virtual a qualquer momento* selecionando *“Bloqueio temporário”*"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ACCOUNT_EXTRACT",
+    "messages": {
+      "texts": [
+        "string, para *acompanhar as movimentações financeiras ou histórico de faturas:* acesse a seção *“Cartões”* e *selecione a imagem* do *cartão que vc quer consultar.*&#10;&#10;Todas as *movimentações financeiras do cartão* selecionado estarão *disponíveis na área de “Últimas transações”.*&#10;&#10;As *compras feitas* com o *cartão virtual Orbi* são *debitadas diretamente do saldo* da sua *conta Orbi.*&#10;&#10;Já as *compras feitas com* o cartão de crédito *Meu Cartão* são *lançadas na fatura. Acessando o item “Faturas”,* será exibido o *seu histórico completo de faturas.*&#10;&#10;&#128161;*Dica:* vc pode *consultar as movimentações financeiras* da sua *conta Orbi* acessando o *item “Conta”* e depois *“Movimentações”.*&#10;&#10;Vc poderá *visualizar todas as suas movimentações ordenadas* pela data que a movimentação foi feita &#128521;"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ACCOUNT_UPDATE",
+    "messages": {
+      "texts": [
+        "string, *para atualizar* o seu *nome, email e telefone celular,* acesse *“Minha Conta”* no *canto superior esquerdo do app Orbi.* Depois entre no *item “Perfil”* &#128522;"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_VIRTUAL_CARD_SPENDING",
+    "messages": {
+      "texts": [
+        "string, para *acompanhar as movimentações financeiras ou histórico de faturas:* acesse a seção *“Cartões”* e *selecione a imagem* do *cartão que vc quer consultar.*&#10;&#10;Todas as *movimentações financeiras do cartão* selecionado estarão *disponíveis na área de “Últimas transações”.*&#10;&#10;As *compras feitas* com o *cartão virtual Orbi* são *debitadas diretamente do saldo* da sua *conta Orbi.*&#10;&#10;Já as *compras feitas com* o cartão de crédito *Meu Cartão* são *lançadas na fatura. Acessando o item “Faturas”,* será exibido o *seu histórico completo de faturas.*&#10;&#10;&#128161;*Dica:* vc pode *consultar as movimentações financeiras* da sua *conta Orbi* acessando o *item “Conta”* e depois *“Movimentações”.*&#10;&#10;Vc poderá *visualizar todas as suas movimentações ordenadas* pela data que a movimentação foi feita &#128521;"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_INVOICE_DUE_DATE",
+    "messages": {
+      "texts": [
+        "string, vc pode *alterar a data de vencimento da sua fatura do Meu Cartão* pelo *app Orbi.*&#10;&#10;Para *alterar a data de vencimento da sua fatura:* acesse a seção *“Cartões”* e *selecione a imagem* com os *dados do Meu Cartão.*&#10;&#10;Depois *selecione* o item *“Ajustes”.* Em seguida escolha *“Alterar vencimento”.*&#10;&#10;Agora é só escolher a *nova data de vencimento* e *“Confirmar”.*"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ACCOUNT_DEPOSIT_CASH",
+    "messages": {
+      "texts": [
+        "string, para *colocar dinheiro na sua conta Orbi* é necessário *gerar um boleto para depósito* e realizar o pagamento.&#10;&#10;O dinheiro *estará na sua conta em até 3 dias úteis.*&#10;&#10;Para *gerar o boleto: no app Orbi, acesse “Conta” e depois selecione o item “Depositar”.*&#10;&#10;Em seguida, *escolha a opção “Depósito via boleto bancário”, digite o valor* que *deseja depositar* na sua *conta Orbi e clique em “Continuar”.*&#10;&#10;Vc poderá *copiar o código de barras para pagar* esse boleto *como preferir.*"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ACCOUNT_PAY_BILLS",
+    "messages": {
+      "texts": [
+        "string, para *pagar contas* utilizando o *app da conta Orbi* acesse a seção *“Conta”* e depois selecione o item *“Pagar conta”.*"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ACCOUNT_INVOICE_INSTALLMENT",
+    "messages": {
+      "texts": [
+        "string, vc *pode parcelar o pagamento da fatura* do *Meu Cartão* pelo *app Orbi.*&#10;&#10;Para *fazer o parcelamento da fatura do Meu Cartão:* acesse a seção “Cartões” e *selecione a imagem* com os *dados do Meu Cartão.*&#10;&#10;Em seguida, escolha *“Pagar por boleto”.*&#10;&#10;Vc *poderá optar* pelo *pagamento total, mínimo ou em até 18 parcelas.* Por fim, *clique* em *“Gerar boleto”.*"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ACCOUNT_INVOICE_HISTORY",
+    "messages": {
+      "texts": [
+        "string, para *acompanhar as movimentações financeiras ou histórico de faturas:* acesse a seção *“Cartões”* e *selecione a imagem* do *cartão que vc quer consultar.*&#10;&#10;Todas as *movimentações financeiras do cartão* selecionado estarão *disponíveis na área de “Últimas transações”.*&#10;&#10;As *compras feitas* com o *cartão virtual Orbi* são *debitadas diretamente do saldo* da sua *conta Orbi.*&#10;&#10;Já as *compras feitas com* o cartão de crédito *Meu Cartão* são *lançadas na fatura. Acessando o item “Faturas”,* será exibido o *seu histórico completo de faturas.*&#10;&#10;&#128161;*Dica:* vc pode *consultar as movimentações financeiras* da sua *conta Orbi* acessando o *item “Conta”* e depois *“Movimentações”.*&#10;&#10;Vc poderá *visualizar todas as suas movimentações ordenadas* pela data que a movimentação foi feita &#128521;"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ACCOUNT_INVOICE_BALANCE",
+    "messages": {
+      "texts": [
+        "string, vc *pode efetuar o pagamento da sua fatura* com *o saldo da sua conta Orbi.*&#10;&#10;Para *pagar a sua fatura com o saldo da sua conta:* acesse a seção *“Cartões”* e *selecione a imagem* com os *dados do Meu Cartão.*&#10;&#10;No item *Fatura Fechada selecione “Pagar”.* Em seguida escolha a opção *“Usar saldo da conta”.*&#10;&#10;Agora é só *informar o valor* e *“Confirmar”.*&#10;&#10;Essa funcionalidade *libera o seu limite de crédito* do *Meu Cartão* na *hora* &#127881;"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ACCOUNT_FEATURES",
+    "messages": {
+      "texts": [
+        "string, no *app Orbi* vc poderá *acessas algumas funcionalidades* do *Meu Cartão:*&#10;&#10;&#128176; consultar *limite;*&#10;&#128197; data de *vencimento da fatura;*&#10;&#128198; *melhor* data de *compra;*&#10;&#128209; *histórico* de faturas;&#10;&#128220; *consulta* de faturas abertas e fechadas;&#10;&#128181; gerar *código de barras* para *pagamento;*&#10;❱ *pagar* a *sua fatura com saldo da conta Orbi* e ter seu *limite liberado na hora;*&#10;&#128197; *alterar* a data de *vencimento;*&#10;&#128231; *alterar* a *forma de recebimento* da sua fatura;&#10;&#128274; aviso viagem e *bloqueio temporário do seu cartão.*&#10;&#10;Todas essas *funcionalidades* estão *disponíveis* para vc *na seção “Cartões”* &#128521;"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ACCOUNT_FEATURES_VIDEO",
+    "messages": {
+      "texts": [
+        "Fizemos um vídeo curtinho que explica tudinho. Vamos assistir?"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ACCOUNT_FEATURES_VIDEO_YES",
+    "messages": {
+      "texts": [
+        "Legal! É só dar um play e assiste sem pressa!"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ACCOUNT_FEATURES_VIDEO_NO",
+    "messages": {
+      "texts": [
+        "Tudo bem \uD83D\uDE09 \nCaso você mude de ideia, é só digitar “Orbi Bank” que explicamos tudinho sobre a conta, beleza?"
+      ],
+      "awaits": [],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_CARDS_PIX",
+    "messages": {
+      "texts": [
+        "Ainda não cadastrou as suas chaves Pix na conta Orbi?",
+        "Com o Orbi é muito fácil",
+        "Quais chaves eu vou poder cadastrar?"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": "https://clarabucketprd.file.core.windows.net/static/Card-Chave-Pix%203%20-%201.png?sv=2020-10-02&st=2022-02-03T16%3A44%3A24Z&se=2025-02-04T16%3A44%3A00Z&sr=f&sp=r&sig=KYBEcRytZdpjT4NQRzGpCi0o9wtvPOep3uIW4hPEeLc%3D"
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_CARDS_REGISTER_PIX",
+    "messages": {
+      "texts": [
+        "Ainda não cadastrou as suas chaves Pix na conta Orbi?",
+        "Com o Orbi é muito fácil",
+        "Quais chaves eu vou poder cadastrar?"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": "https://clarabucketprd.file.core.windows.net/static/Card-Chave-Pix%203%20-%201.png?sv=2020-10-02&st=2022-02-03T16%3A44%3A24Z&se=2025-02-04T16%3A44%3A00Z&sr=f&sp=r&sig=KYBEcRytZdpjT4NQRzGpCi0o9wtvPOep3uIW4hPEeLc%3D"
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ACCOUNT_FEATURES_HOW_OPEN_BANK",
+    "messages": {
+      "texts": [
+        "String,*o Open Banking, ou Sistema Financeiro de Dados Abertos, é uma iniciativa que permite que você compartilhe seus dados com diferentes instituições financeiras autorizadas pelo Banco Central.\n\nCom o Open Banking você tem mais liberdade de escolha para decidir quando, com quem e quais dados você deseja compartilhar e, assim, ter acesso a produtos e serviços financeiros que tenham mais a ver com o seu perfil;"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ACCOUNT_FEATURES_OPEN_BANK_SECURITY",
+    "messages": {
+      "texts": [
+        "String,*o Open Banking é seguro.\n\nTodas as instituições participantes do Open Banking são reguladas pelo Banco Central do Brasil, tendo que atender altos padrões de segurança, sendo responsáveis pela segurança, sigilo e integridade dos dados e serviços compartilhados. \n\nTodas as transações devem obedecer às premissas previstas na Lei do Sigilo Bancário e pela LGPD (Lei Geral de Proteção de Dados), além de todas as normas geridas pelo Banco Central do Brasil.\n\n\uD83D\uDC49 Fique atento: nenhuma instituição pode fazer o compartilhamento ou obter o seu histórico financeiro sem a sua autorização. Você controla o compartilhamento pelo Internet Banking ou app do seu banco.;"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ACCOUNT_FEATURES_CONTROLER_DATA",
+    "messages": {
+      "texts": [
+        "String,*o controle de dados está nas suas mãos.\n\nAs instituições financeiras só poderão receber ou enviar informações se você autorizar. \n\nSem a sua autorização não haverá intercâmbio dos dados. O controle dos dados enviados será administrado e escolhido por você.\n\n\uD83D\uDC49 Fique atento: nenhuma instituição pode fazer o compartilhamento ou obter o seu histórico financeiro sem a sua autorização. Você controla o compartilhamento pelo Internet Banking ou app do seu banco."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ACCOUNT_FEATURES_OPEN_INFO_SHARE",
+    "messages": {
+      "texts": [
+        "String,*após a sua autorização para envio, as informações serão recebidas através de uma integração de serviços entre sistemas bancários.\n\nPortanto, fique tranquilo, quem escolhe quando e quais dados a serem enviados é você"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ACCOUNT_FEATURES_OPEN_BENEFITS",
+    "messages": {
+      "texts": [
+        "String,*a principal vantagem do Open Banking é que você ganha mais controle da sua vida financeira, além de mais autonomia e liberdade para escolher a instituição financeira que oferece os melhores produtos e serviços.\n\nAs instituições financeiras ganham a oportunidade de conhecer melhor o seu perfil e oferecer soluções personalizadas."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ACCOUNT_FEATURES_OPEN_DATA_SHARE",
+    "messages": {
+      "texts": [
+        "String,*através do Open Banking você pode compartilhar os seus dados cadastrais e autorizar pagamentos utilizando o Pix sem a necessidade de acessar o app da Conta Orbi.\n\n\uD83D\uDC49 Por exemplo: você pode fazer uma compra pela internet e realizar o pagamento utilizando apenas a sua chave Pix.\n\n\uD83D\uDC49 Importante: o outro app só pode fazer transações se você autorizar! Com o Open Banking você está no controle."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ACCOUNT_FEATURES_GUIDELINES_INFOS",
+    "messages": {
+      "texts": [
+        "String,*todo processo de compartilhamento será realizado nos canais digitais das instituições. \n\nO primeiro ambiente será de identificação (realizar login e senha, por exemplo no App ou Web Site), depois ocorrerá o redirecionamento para a instituição que possui seus dados para confirmar a autorizar o compartilhamento e então, é retomado do primeiro ambiente onde solicitou compartilhamento dos dados."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ACCOUNT_FEATURES_DIFFERENCE_PIX_OPEN",
+    "messages": {
+      "texts": [
+        "String* com o Open Banking você pode autorizar a realização de pagamentos utilizando as suas chaves Pix sem precisar acessar a Conta Digital Orbi.\n\n\uD83D\uDC49 Por exemplo: você pode autorizar um app de gestão de contas bancárias a fazer um pix utilizando o saldo da sua Conta Digital Orbi.\n\n\uD83D\uDC49 Importante: o outro app só pode fazer transações se você autorizar! Com o Open Banking você está no controle."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ACCOUNT_FEATURES_DIFFERENCE_INFO_PIX",
+    "messages": {
+      "texts": [
+        "String,*com o Open Banking você pode autorizar a realização de pagamentos utilizando as suas chaves Pix sem precisar acessar a Conta Digital Orbi.\n\n\uD83D\uDC49 Por exemplo: você pode autorizar um app de gestão de contas bancárias a fazer um pix utilizando o saldo da sua Conta Digital Orbi.\n\n\uD83D\uDC49 Importante: o outro app só pode fazer transações se você autorizar! Com o Open Banking você está no controle."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ACCOUNT_FEATURES_USE_INFO",
+    "messages": {
+      "texts": [
+        "String,*o Open Banking é executado apenas por meio de canais digitais, como aplicativos das instituições financeiras.\n\n\uD83D\uDC49 Fique atento: nenhuma instituição pode fazer o compartilhamento ou obter o seu histórico financeiro sem a sua autorização. Você controla o compartilhamento pelo Internet Banking ou app do seu banco"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ACCOUNT_FEATURES_PRICE_INFO",
+    "messages": {
+      "texts": [
+        "String,*não existe uma cobrança extra nas operações de pagamento através do Open Banking."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ACCOUNT_FEATURES_CENTER_HELP",
+    "messages": {
+      "texts": [
+        "String,*para obter mais informações ou ajuda referente ao Open Banking acesse um de nossos canais de atendimento:\n\nSAC\n0800 600 6601\nO atendimento é 24 horas, todos os dias.\n\nOuvidoria\n0800 727 0127\nHora̝rio de atendimento:\nEm dias úteis, das 10h às 16h.."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_HOW_IS_PIX",
+    "messages": {
+      "texts": [
+        "O Pix é um meio de pagamento criado pelo Banco Central do Brasil que facilita a transferência de dinheiro entre pessoas e empresas.\n\nAs transferências são instantâneas, 24 horas por dia, 7 dias da semana, incluindo feriados.  \n\nCom o Pix é possível enviar e receber dinheiro em segundos \uD83D\uDE09"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_WHAT_ARE_PIX_KEYS",
+    "messages": {
+      "texts": [
+        "As chaves Pix funcionam como um “apelido” para os seus dados. \n\nAo invés de você informar o seu banco, agência, número da conta e CPF, no Pix você informa uma chave.\n\nAs chaves Pix podem ser:\n\uD83D\uDC49 seu CPF;\n\uD83D\uDC49 número do celular;\n\uD83D\uDC49 e-mail e\n\uD83D\uDC49 chave aleatória.\n\nOlha só, você pode registrar até cinco chaves Pix por conta bancária."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_WHAT_IS_RANDOM_KEY",
+    "messages": {
+      "texts": [
+        "String, a chave aleatória é um código gerado aleatoriamente pelo Banco Central. \n\nEle é composto por letras e números e a principal vantagem é não precisar informar nenhum dado pessoal para receber dinheiro na sua conta do Orbi Bank.\n\nOlha só, você não pode pedir a portabilidade de uma chave aleatória. \n\nVocê pode ter diferentes chaves aleatórias cadastradas em diferentes instituições financeiras."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_PIX_KEY_MORE_THAN_BANK",
+    "messages": {
+      "texts": [
+        "String, uma chave Pix só pode estar vinculada a uma conta.\n\nVocê pode ter chaves Pix registradas em contas de diferentes  instituições financeiras, mas nunca repetir a chave.\n\nUm exemplo: você não pode registrar o seu CPF como chave Pix em duas contas de diferentes bancos ao mesmo tempo."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_CREATE_KEY",
+    "messages": {
+      "texts": [
+        "String, para cadastrar as suas chaves Pix basta acessar o item Pix aqui no nosso app.\n\nDepois é só selecionar o item “Cadastro de chaves”.\n\nVocê pode cadastrar:\n\uD83D\uDC49 seu CPF;\n\uD83D\uDC49 número do celular;\n\uD83D\uDC49 e-mail e\n\uD83D\uDC49 chave aleatória.\n\nMas preste atenção: caso a chave Pix já esteja cadastrada em outra conta, você poderá solicitar a sua portabilidade. Para isso, é só seguir os passos aqui no nosso app \uD83D\uDE09"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_MAKE_TRANSFER_PIX",
+    "messages": {
+      "texts": [
+        "String, antes de te responder, tira uma dúvida pra gente: você quer fazer um pix para uma chave Pix OU um QR Code?\n\n"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_MAKE_TRANSFER_PIX_DADOSCONTA",
+    "messages": {
+      "texts": [
+        "String, para fazer um Pix basta acessar o item Pix aqui no app da conta do Orbi Bank.\n\nCaso você não tenha uma chave Pix do destinatário, não tem problema. \n\nEscolha a opção “transferir”, e depois selecione no item \"não tenho a chave do destinatário\".\n\nPor fim, você só precisa informar os seguintes dados do destinatário: Nome, CPF, Banco ou Serviço de Pagamento (exemplo: PayPal), agência, conta  e o valor que você deseja transferir.\n\n\uD83D\uDC49 Importante: para fazer transferências ou pagamentos você deverá informar a sua senha de 4 dígitos da conta do Orbi Bank."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_MAKE_TRANSFER_PIX_KEY",
+    "messages": {
+      "texts": [
+        "String, para fazer um Pix basta acessar o item Pix aqui no app da conta do Orbi Bank.\n\nSe você tiver a chave Pix do destinatário, escolha o item “Transferir”. Depois é só informar a chave Pix e, em seguida, o valor da transferência.\n\n\uD83D\uDC49 Importante: para fazer transferências ou pagamentos você deverá informar a sua senha de 4 dígitos da conta do Orbi Bank."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_MAKE_TRANSFER_PIX_QRCODE",
+    "messages": {
+      "texts": [
+        "String, para fazer um pagamento utilizando um QR Code, basta acessar o item Pix aqui no app da conta do Orbi Bank.\nDepois selecione a opção “Pagar” e utilize a função “Ler QR Code”.\n\n\uD83D\uDC49 Importante: para fazer transferências ou pagamentos você deverá informar a sua senha de 4 dígitos da conta do Orbi Bank."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_REQUEST_PORTABILITY",
+    "messages": {
+      "texts": [
+        "String, neste momento não temos essa funcionalidade no nosso app.\n\nMas, garanto que logo logo você vai poder solicitar a portabilidade de sua chave Pix \uD83D\uDE09"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_MANDATORY_REGISTER_KEYS",
+    "messages": {
+      "texts": [
+        "String, você não precisa ter uma chave Pix para receber, fazer transferências ou pagamentos usando Pix.\n\nAs chaves Pix funcionam como um apelido para os seus dados bancários facilitando o processo de transferência de valores.\n\nPara receber um Pix sem ter uma chave Pix basta informar seus dados bancários - nome completo, banco, agência, número da conta, tipo da conta e CPF ou CNPJ - para o pagador.\n\nSe você quiser fazer um Pix para um destinatário que não possui chaves Pix você vai precisar dos dados bancários do recebedor."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_CARD_FISICAL",
+    "messages": {
+      "texts": [
+        "String, o cartão virtual da conta do Orbi Bank foi desenvolvido para ser usado de preferência nos pagamentos online. Você pode usar em lojas virtuais, aplicativos de entregas ou transporte, serviços de streaming e qualquer transação feita pela internet.\n\nPara utilizar o cartão virtual da conta do Orbi Bank em lojas físicas ou viagens o estabelecimento precisa aceitar pagamentos via QR Code."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_RECEIVE_PIX",
+    "messages": {
+      "texts": [
+        "String, você quer receber usando uma de suas chaves Pix, gerar um QR Code ou utilizar o Pix Copia e Cola?"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_RECEIVE_PIX_USE_KEY_PIX",
+    "messages": {
+      "texts": [
+        "String, você pode receber um pagamento compartilhando as suas chaves Pix. Para isso, basta acessar o item “Minhas Chaves”. Depois é só selecionar a chave que deseja compartilhar e clicar em “Compartilhar Chave”.\n\nGostamos de manter a transparência em relação aos seus dados. Vamos mostrar quais dados serão compartilhados com o destinatário e, para concluir, basta clicar “Continuar”.\n\nVocê vai compartilhar as suas chaves utilizando o recurso de compartilhamento do seu dispositivo."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_RECEIVE_GENERATE_QRCODE",
+    "messages": {
+      "texts": [
+        "String, para receber um pagamento através de um QR Code basta acessar o item Pix, aqui no app da Conta Orbi, e selecionar o item “Receber”. \n\nEm seguida, você vai escolher qual chave Pix que será utilizada para receber o pagamento.\n\nNesse momento, também é possível informar o valor, um identificador e uma descrição para esse recebimento.\n\nPor fim, clique em “Confirmar” que o QR Code será gerado. \n\nO pagamento pode ser feito na hora. Basta que o pagador faça a leitura do QR Code com o app do seu banco. \n\nTambém é possível compartilhar, com os contatos da sua agenda, o QR Code, clicando em “Compartilhar QR Code” ou o link para pagamento clicando em “Copiar Link” \uD83D\uDE09"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_RECEIVE_COPY_PAST",
+    "messages": {
+      "texts": [
+        "String, caso não seja possível receber através de um QR Code você ainda pode gerar um link para recebimento chamado de “Pix Copia e Cola”.\n\nPara isso, basta acessar o item Pix, aqui no app da Conta Orbi, e selecionar o item “Receber”. \n\nEm seguida, você vai escolher qual chave Pix que será utilizada para receber o pagamento.\n\nNesse momento, também é possível informar o valor, um identificador e uma descrição para esse recebimento.\n\nPor fim, clique em “Confirmar”. Será gerado o QR Code e também o link para pagamento.\n\nClique em “Copiar Link” e depois compartilhe com quem for efetura o pagamento \uD83D\uDE09"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_RETURN_PIX",
+    "messages": {
+      "texts": [
+        "String, para devolver um Pix você deve fazer uma transferência de mesmo ou parte do valor para a conta ou chave Pix que efetuou o depósito utilizando o nosso app.\n\nOlha só, você precisa ter saldo suficiente na sua conta do Orbi Bank \uD83D\uDE09"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_INFO_BANCARIOS_DEST",
+    "messages": {
+      "texts": [
+        "String, neste momento não temos essa funcionalidade no nosso app.\n\nMas, garanto que logo logo você vai poder fazer um Pix usando os dados bancários do destinatário \uD83D\uDE09"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_HOW_PAY_PIX",
+    "messages": {
+      "texts": [
+        "String, para pagar com Pix basta acessar o item Pix aqui no nosso app.\n\nDepois é só selecionar o item “Pagar”. \n\nVocê pode fazer a leitura do QR Code utilizando a câmera do seu celular. É só selecionar a opção “Ler QR Code”.\n\nSe preferir, copie o código do QR Code que você quer pagar e selecione a opção “Pix copia e cola”. Aí é só colar o código no campo informado e clique em “Continuar”. \n\nConfere os dados direitinho,  tá? Depois é só dar o “Confirmar”.\n\nOlha só, para fazer  pagamentos você vai informar a sua senha de 4 dígitos da conta do Orbi Bank."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_HOW_DELETE_KEY_PIX",
+    "messages": {
+      "texts": [
+        "String, para excluir uma chave Pix basta acessar o item Pix aqui no nosso app.\n\nDepois é só selecionar o item “Minhas chaves”.\n\nVamos mostrar as suas chaves Pix cadastradas aqui conosco. \n\nAí você seleciona a chave que deseja excluir e em seguida o item “Excluir chave”.\n\nDepois você vai precisar confirmar a exclusão da chave  dando o seu “Sim, quero excluir”.\n\nOlha só, para sua segurança vamos enviar um código de segurança para o seu e-mail. Aquele que está no cadastro da sua conta do Orbi Bank.\n\nVocê vai digitar ou colar esse código no campo “Código” e em seguida selecionar “Continuar”.\n\nPor fim, você informa a sua senha de 4 dígitos da conta do Orbi Bank."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_HAS_CARD",
+    "messages": {
+      "texts": [
+        "String, neste momento, a conta do Orbi Bank não possui cartão de débito. \n\nPara usar o saldo da sua conta do Orbi Bank em compras ou pagamentos, utilize o Pix como meio de pagamento.\n\nAh! Você pode sempre contar com o Meu Cartão para as suas compras a crédito."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_UTTER_HOR_TO_USE_TO_BUY",
+    "messages": {
+      "texts": [
+        "String, você pode ativar o cartão virtual do Meu Cartão para fazer as suas compras.\n\nPara ativar o cartão virtual do Meu Cartão é só acessar a seção “Cartões” e depois selecionar a imagem do Meu Cartão. \n\nDepois acesse o item “Cartão Virtual do Meu Cartão” e selecione “Bora ativar o cartão!”\n\nAgora, se você quiser usar o saldo da sua conta do Orbi Bank para fazer compras ou pagamentos, utilize o Pix como meio de pagamento.\n\nEm breve, você também poderá contar com o cartão da conta do Orbi Bank \uD83D\uDE09"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_LIMIT_UPGRADE",
+    "messages": {
+      "texts": [
+        "String, neste momento, para fazer compras a crédito, você pode utilizar o Meu Cartão.\n\nAgora, se você quiser usar o saldo da sua conta do Orbi Bank para fazer compras ou pagamentos, utilize o Pix como meio de pagamento."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_LIMIT_HOW_UPGRADE",
+    "messages": {
+      "texts": [
+        "String, você pode solicitar o aumento de limite do Meu Cartão através do app Renner (https://app.lojasrenner.com.br/whatsapprenner). Basta selecionar a seção “Cartões”, depois de entrar com sua senha, escolha “Opções”, por fim selecione “Solicitar aumento de limite”. \n\nOlha só, devido às políticas internas e à legislação vigente os limites poderão ser ajustados.  Sempre que o aumento de limite estiver disponível, você será avisado por SMS \uD83D\uDE09\n\n\uD83D\uDCA1 Lembre-se: acompanhe seus limites disponíveis e sempre faça uma consulta antes de realizar suas compra."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_ASK_ABOUT_GENERAL",
+    "messages": {
+      "texts": [
+        "String, neste momento, a conta do Orbi Bank não possui cartão virtual.\n\nVocê pode utilizar o cartão virtual do Meu Cartão. \n\nO cartão virtual fica aqui no nosso app e você faz compras a crédito exclusivamente pela internet e sem a necessidade de um cartão físico.\n\nAgora, se você quiser fazer compras ou pagamentos utilizando o saldo da sua conta do Orbi Bank é necessário usar o Pix como meio de pagamento."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_VIRTUAL_CARD_INFOS",
+    "messages": {
+      "texts": [
+        "String, você pode ativar e visualizar o cartão virtual do Meu Cartão para fazer as suas compras.\n\nPara ativar o cartão virtual do Meu Cartão é só acessar a seção “Cartões”.\n\nDepois acesse o item “Cartão Virtual do Meu Cartão” e selecione “Bora ativar o cartão!”\n\nDepois de informar a sua senha transacional (aquela que você utiliza para realizar suas compras), você visualiza todos os dados do cartão virtual do MeuCartão.\n\nOs dados do Meu Cartão que você vai visualizar são: nome do titular, número do cartão, data de vencimento e código de segurança.\n\nCom o cartão virtual do Meu Cartão você faz compras a crédito em sites de compras, apps e serviços online diversos.\n\nAgora, se você quiser usar o saldo da sua conta do Orbi Bank para fazer compras ou pagamentos, utilize o Pix como meio de pagamento \uD83D\uDE09"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_CHOICE_BANK/MYCARD",
+    "messages": {
+      "texts": [
+        "String, para acompanhar as movimentações feitas com o Meu Cartão é só acessar a seção “Cartões”.\n\nTodas as movimentações financeiras realizadas com o Meu Cartão estão disponíveis na área de “Últimas transações” \uD83E\uDD17"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_FINANCIAL_MOVEMENTS_ORBI_BANK",
+    "messages": {
+      "texts": [
+        "String, é bem simples! Para acompanhar as movimentações feitas com o cartão do Orbi Bank, basta acessar a seção “Cartões” e depois selecionar a imagem do cartão do Orbi Bank. \n\nTodas as movimentações financeiras realizadas com o seu cartão do Orbi Bank estão disponíveis na área de “Suas últimas transações”.\n\nOlha só, as compras feitas com o cartão virtual da conta do Orbi Bank são debitadas diretamente do saldo da sua conta do Orbi Bank."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_FINANCIAL_MOVEMENTS_MYCARD",
+    "messages": {
+      "texts": [
+        "String, é bem simples! Para acompanhar as movimentações feitas com o Meu Cartão, basta acessar a seção “Cartões” e depois selecionar a imagem do Meu Cartão. \n\nTodas as movimentações financeiras realizadas com o Meu Cartão estão disponíveis na área de “Suas últimas transações”."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_FINANCIAL_MOVEMENTS_HISTORIC",
+    "messages": {
+      "texts": [
+        "String, você pode acessar o histórico de faturas do Meu Cartão pelo nosso app.\n\nPara acessar o histórico de faturas do Meu Cartão é só acessar a seção “Cartões”.\n\nEm seguida, acesse o item “Faturas”. Lá será exibido o seu histórico completo de faturas \uD83E\uDD17"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_WITHDRAW",
+    "messages": {
+      "texts": [
+        "String, neste momento ainda não é possível fazer saques em dinheiro da conta do Orbi Bank.\n\nMas temos uma dica para dar: você pode fazer um Pix para outra conta que tenha saque disponível. Isso fica entre nós, viu? \uD83D\uDE09"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_BLOCK_CARD_CHOICE",
+    "messages": {
+      "texts": [
+        "String, você pode bloquear o cartão virtual do Meu Cartão a qualquer momento!\n\nPara bloquear o seu cartão virtual do Meu Cartão é só acessar a seção “Cartões”. \n\nDepois acesse “Cartão Virtual do Meu Cartão”.\n\nAgora é só ativar a opção “Bloqueio temporário”.\n\nQuando quiser utilizar o cartão é só voltar na seção “Cartões”  e desbloquear o cartão virtual. \n\nLegal, né? É bem simples!"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_BLOCK_CARD_ORBIBANK",
+    "messages": {
+      "texts": [
+        "String, você pode bloquear o seu cartão virtual a qualquer momento!\n\nPara bloquear o seu cartão virtual da conta do Orbi Bank é só acessar a seção “Cartões” e depois selecionar a imagem do cartão do Orbi Bank. \n\nAgora é só ativar a opção “Bloqueio temporário”.\n\nQuando quiser utilizar o cartão é só voltar na seção “Cartões”  e reativar o cartão virtual. \n\nViu, é bem simples!"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_BLOCK_CARD_MYCARD",
+    "messages": {
+      "texts": [
+        "String, você pode bloquear o seu cartão virtual a qualquer momento!\n\nPara bloquear o seu cartão virtual do Meu Cartão é só acessar a seção “Cartões” e depois selecionar a imagem do Meu Cartão. \n\nAgora é só ativar a opção “Bloqueio temporário”.\n\nQuando quiser utilizar o cartão é só voltar na seção “Cartões”  e reativar o cartão virtual. \n\nViu, é bem simples!"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_UPDATE_CLIENT_INFORMATION",
+    "messages": {
+      "texts": [
+        "String, para atualizar o seu nome de preferência, foto, email, telefone celular, endereço, nome da mãe ou seus dados financeiros você precisa acessar a seção “Meu Orbi”. \n\nÉ aquele ícone com a silhueta de uma pessoa, sabe? Fica no canto superior esquerdo do nosso app. \n\nDepois é só entrar no item “Perfil” e atualizar seus dados."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_PAY_BILLS",
+    "messages": {
+      "texts": [
+        "String, neste momento não temos essa funcionalidade no nosso app.\n\nMas, garanto que logo logo você vai poder pagar as suas contas pelo app do Orbi Bank \uD83D\uDE09"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_INVOICE_PAYMENT",
+    "messages": {
+      "texts": [
+        "String, para fazer o parcelamento da fatura do Meu Cartão você precisa pagar um dos valores da oferta de parcelamento.\n\nEsses valores estão disponíveis na sua fatura. \n\nEscolha a opção mais adequada e faça o pagamento do valor exato que escolheu, nenhum centavo a mais ou a menos. \n\nApós a compensação do pagamento, o parcelamento será efetivado."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_INVOICE_PAYMENT_PAY",
+    "messages": {
+      "texts": [
+        "String, neste momento não temos essa funcionalidade no nosso app.\n\nMas, garanto que logo logo você vai poder pagar a fatura do Meu Cartão utilizando o saldo da sua conta Orbi Bank \uD83D\uDE09"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_FEATURES",
+    "messages": {
+      "texts": [
+        "String, ocê pode acessar algumas funcionalidades do Meu Cartão através do nosso app:\n\n\uD83D\uDCB0 consultar limite; \n\uD83D\uDCC5 data de vencimento da fatura;\n\uD83D\uDCC6 melhor data de compra;\n\uD83D\uDCD1 histórico de faturas;\n\uD83D\uDCDC consulta de faturas abertas e fechadas;\n\uD83D\uDCB5 gerar código de barras para pagamento; \n\uD83D\uDD12 bloqueio temporário do cartão virtual;\n\uD83D\uDECD pagar a sua fatura com saldo da conta do Orbi Bank e ter seu limite liberado na hora;\n\uD83D\uDCB5 parcelamento da fatura do Meu Cartão.\n\nLegal, né? Todas essas funcionalidades estão disponíveis para você na seção “Cartões” \uD83D\uDE09"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_FEATURES_CHANGE_EXPIRATION",
+    "messages": {
+      "texts": [
+        "String, para alterar o vencimento da fatura do Meu Cartão, você deve baixar o app Renner (https://app.lojasrenner.com.br/whatsapprenner). \n\nLá você acessa a seção “Cartões” e depois seleciona “Opções”. \n\nPor fim, é só acessar a opção “Alterar Vencimento da Fatura” e escolher a melhor data para você!"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_FEATURES_USE_ABROAD",
+    "messages": {
+      "texts": [
+        "String, para utilizar o Meu Cartão no exterior, você deve habilitar o serviço de “Aviso Viagem” através do app Renner (https://app.lojasrenner.com.br/whatsapprenner). \n\nLá você seleciona a seção “Cartões”. Depois de digitar a sua senha, escolhe “Opções”.\n\nEm seguida é só selecionar “Aviso Viagem”. Lá você salva a data da viagem. Pode ser só data de ida, só data de volta ou as datas de ida e volta. \n\nAh! Você pode alterar as datas a qualquer momento \uD83D\uDE09."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_ENABLE_CARD",
+    "messages": {
+      "texts": [
+        "String, você pode ativar e visualizar o cartão virtual do Meu Cartão para fazer as suas compras.\n\nPara ativar o cartão virtual do Meu Cartão é só acessar a seção “Cartões”.\n\nDepois acesse o item “Cartão Virtual do Meu Cartão” e selecione “Bora ativar o cartão!”\n\nCom o cartão virtual do Meu Cartão você faz compras a crédito em sites de compras, apps e serviços online diversos.\n\nAgora, se você quiser usar o saldo da sua conta do Orbi Bank para fazer compras ou pagamentos, utilize o Pix como meio de pagamento \uD83D\uDE09"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_REQUEST_PHYSICALCARD_THROUGH_APP",
+    "messages": {
+      "texts": [
+        "String, neste momento a conta do Orbi Bank não possui um cartão físico e virtual.\n\nPara fazer compras a crédito, você pode utilizar o Meu Cartão.\n\nAgora, se você quiser usar o saldo da sua conta do Orbi Bank para fazer compras ou pagamentos, utilize o Pix como meio de pagamento."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_CHANGE_EXPIRATION_THROUGH_APP",
+    "messages": {
+      "texts": [
+        "String, para alterar o vencimento da fatura do Meu Cartão, você deve baixar o app Renner (https://app.lojasrenner.com.br/whatsapprenner). \n\nLá você acessa a seção “Cartões” e depois seleciona “Opções”. \n\nPor fim, é só acessar a opção “Alterar Vencimento da Fatura” e escolher a melhor data para você!"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_MC_TRASACTIONAL_PASSWORD",
+    "messages": {
+      "texts": [
+        "String, para visualizar a senha transacional do Meu Cartão, você deve baixar o app Renner (https://app.lojasrenner.com.br/whatsapprenner). \n\nLá você acessa a seção “Cartões” e depois seleciona “Opções”.\n\nDepois é só acessar a opção “Visualizar senha do Meu Cartão” e seguir as instruções para fazer a biometria facial.\n\nPor fim, \ninforme os 4 últimos números e cvv do Meu Cartão.\n\nAh! Se você preferir, solicite uma 2a. via de senha na Central de Atendimento do Meu Cartão, através dos telefones: ☎ 3004-5060 (capitais e regiões metropolitanas) e ☎ 0800 073 6637 (demais localidades).\n\nAgora, caso você queira alterar a senha do Meu Cartão, é só ir até a Lojas Renner de sua preferência e usar um dos nossos totens de autoatendimento.\n\nUma dica importante: para visualizar ou alterar a sua senha, o Meu Cartão deve estar desbloqueado \uD83D\uDE09\n\n"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_BLOCK_CARD",
+    "messages": {
+      "texts": [
+        "String, não se preocupe. Você pode seguir usando o saldo da conta para compras, pagamentos e transferências utilizando o Pix.\n\nApenas o cartão de crédito Meu Cartão é bloqueado \uD83D\uDE09"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_DELETED_VIRTUAL",
+    "messages": {
+      "texts": [
+        "String, não é possível excluir o cartão virtual do Meu Cartão.\n\nAh! Você pode bloquear o cartão virtual sempre que precisar e reativar quando for usar.\n\nTudo de forma simples, aqui no app do Orbi Bank \uD83D\uDE09"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_DELETED_VIRTUAL_ORBIBANK",
+    "messages": {
+      "texts": [
+        "String, não é possível excluir o cartão virtual da conta do Orbi Bank.\n\nAqui no nosso app você pode bloquear o cartão virtual ou renovar o código CVV sempre que precisar.\n\nOlha só, pra sua proteção, o Código de Segurança (CVV) do cartão virtual é renovado a cada 24 horas.\n\nAh! Pode ficar tranquilo. Serviços por assinatura ou de transporte (app de streaming, sites de notícias, etc) não serão suspensos com a mudança de CVV \uD83D\uDE09\n\nO CVV é validado quando você cadastra o seu cartão virtual como modo de pagamento nesses aplicativos."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_CHANGE_CVV",
+    "messages": {
+      "texts": [
+        "String, você pode renovar o CVV (Código de Segurança) do seu cartão virtual a qualquer momento!\n\nPara renovar o CVV do seu cartão virtual Orbi: acesse a seção “Cartões” e selecione a imagem do cartão virtual Orbi.\n\nNo item “Código de segurança” clique em “Renovar”. Pronto o código CVV foi alterado e o antigo já não pode ser mais utilizado.\n\n\uD83D\uDC49 Importante: serviços por assinatura ou de transporte (app de streaming, sites de notícias, etc) poderão ser suspensos devido a falta de pagamento. Atualize o código CVV sempre que for efeturar pagamento nesses apps."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_DEPOSITY",
+    "messages": {
+      "texts": [
+        "String, para colocar dinheiro na sua conta do Orbi Bank primeiro você precisa criar a sua chave Pix. \n\nDepois é só você fazer um Pix para a sua conta com o valor desejado \uD83D\uDE09"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_AGREEING",
+    "messages": {
+      "texts": [
+        "Tudo bem! Quando precisar é só chamar."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_CASHBACK_ABOUT",
+    "messages": {
+      "texts": [
+        "String, o cashback do Orbi Bank é um programa de benefícios criado especialmente para você.\n\nCom ele, parte do valor das compras feitas nas nossas lojas parceiras viram crédito na sua conta digital Orbi Bank. \n\nBasta você acessar a nossa seção de “Benefícios” e fazer suas compras nas nossas  lojas parceiras. \n\nPronto, em até 90 dias úteis o cashback será creditado na sua conta Orbi Bank.\n\nLegal né?\n\nMas não esquece, só valem as compras feitas aqui pelo nosso app através da seção “Benefícios”."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_CASHBACK_SEE_BALANCE",
+    "messages": {
+      "texts": [
+        "String, para consultar o seu saldo de cashback é só acessar a seção de “Benefícios” aqui no nosso app.\n\nLá você vai encontrar o seu Cashbackômetro. \n\nO Cashbackômetro vai mostrar o seu saldo atual de cashback, o total recebido nos últimos 12 meses e o total até hoje.\n\nLegal, né? Então vem aproveitar todos esses benefícios."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_CASHBACK_NOT_RECEIVED",
+    "messages": {
+      "texts": [
+        "String, o prazo máximo para receber o seu cashback na conta digital do Orbi Bank é de até 90 dias úteis após fazer a compra na loja parceira. \n\nVocê pode consultar os valores de cashback que estão aguardando liberação acessando o seu Cashbackômetro na seção de “Benefícios”.\n\nDepois é só selecionar o item “Consultar meu cashback”. Você pode consultar os cashbacks que estão aguardando liberação e a data máxima prevista para entrar na sua conta digital do Orbi Bank.\n\nAgora, se o crédito não tiver sido feito até a data informada, entre em contato com a nossa central de atendimento Orbi Bank através do telefone: 0800 600 6601.\n\nSe preferir, você também pode chamar um de nossos atendentes por aqui mesmo \uD83D\uDE09."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_CASHBACK_NOT_REGISTERED",
+    "messages": {
+      "texts": [
+        "String, após fazer a compra em uma das nossas lojas parceiras, o cashback pode levar até uma hora para ser registrado. \n\nDepois desse período, o valor vai aparecer como “aguardando liberação” no seu Cashbackômetro que você pode consultar acessando a seção de “Benefícios”.\n\nDepois é só selecionar o item “Consultar meu cashback”. Você pode consultar os cashbacks que estão aguardando liberação e a data máxima prevista para entrar na sua conta digital do Orbi Bank.\n\nAgora, se o crédito não tiver sido feito até a data informada, entre em contato com a nossa central de atendimento Orbi Bank através do telefone: 0800 600 6601.\n\nSe preferir, você também pode chamar um de nossos atendentes por aqui mesmo \uD83D\uDE09."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_CASHBACK_PARTNER_STORES",
+    "messages": {
+      "texts": [
+        "String, você pode consultar as lojas parceiras, aquelas que transformam parte do valor das suas compras em dinheiro na conta do Orbi Bank, acessando a seção de “Benefícios” aqui no nosso app.\n\nLá você vai encontrar o item “Lojas Parceiras”. São várias marcas, de diversos segmentos, que oferecem cashback de até R$ 299 na sua conta Orbi Bank. \n\nOu seja, você compra seus produtos favoritos e ainda recebe uma parte do valor de volta. \n\nAh! E nessa parceria não tem nada de letras miúdas, asteriscos, taxas ou mensalidade, é só curtir do seu jeito todas as vantagens.  \n\nGostou? Aposto que sim! Então é só aproveitar todos esses benefícios."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_CASHBACK_TAG_VELOE",
+    "messages": {
+      "texts": [
+        "String, aqui no Orbi Bank você conta com uma super vantagem na Tag de estacionamento Veloe!\n\nContratando até o final mês de dezembro de 2022, os 8 primeiros meses a mensalidade é zero \uD83C\uDF89\n\nUtilizando o Meu Cartão você ainda conta com a praticidade do débito das mensalidades diretamente na fatura \uD83D\uDE09\n\nAh! a adesão aos planos pós ou pré-pagos da Veloe será aprovada conforme a análise de crédito!\n\nPara saber como funciona e ativar a sua tag acesse o banner da Veloe na seção de “Benefícios”, aqui no nosso app.\n\nAgora, para mais instruções de uso, ou se precisar de qualquer atendimento, conte com os canais de atendimento da Veloe acessando: (http://www.veloe.com.br)."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_OFFENSE_RACIST_TREATMENT",
+    "messages": {
+      "texts": [
+        "O atendimento é virtual, mas a nossa equipe merece ser bem tratata. O uso de palavras ou expressões machistas, racistas e homofóbicas não são legais e nos deixam muito chateados."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_OFFENSE_WRONG_TREATMENT",
+    "messages": {
+      "texts": [
+        "O atendimento é virtual, mas a nossa equipe merece ser bem tratata. O uso de algumas palavras ou expressões não são legais e nos deixam muito chateados."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_OFFENSE_WRONG_TREATMENT_FINISH",
+    "messages": {
+      "texts": [
+        "O atendimento é virtual, mas a nossa equipe merece ser bem tratata. O uso de algumas palavras ou expressões não são legais e nos deixam muito chateados."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_OFFENSE_OTHER_FLOW",
+    "messages": {
+      "texts": [
+        "\uD83D\uDCA1Uma dica para uma boa conversa: \n\nPergunte de forma bem objetiva. Ex.: Como registro a uma chave Pix?\n\nCaso tenha alguma dúvida específica, conte com a ajuda de um dos nossos especialistas.\n\nMas lembre-se: com educação \uD83D\uDE0A"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_SAQUE_RAPIDO_HOW_IS",
+    "messages": {
+      "texts": [
+        "String, o Saque Rápido é um empréstimo pessoal disponível para você.\n\nCom ele, você pode iniciar o curso que você tanto queria, realizar a tão sonhada viagem ou até mesmo dar aquela forcinha no orçamento ❤\n\nE ainda tem essas vantagens:\n\uD83D\uDE09 Parcelamento em até 15 vezes;\n\uD83E\uDD1D Parcelas fixas;\n\uD83D\uDCB5 Valor disponibilizado em até 1h na sua conta do Orbi Bank;\n\uD83D\uDCC5 Até 70 dias para começar a pagar;\n\nAh! O crédito é sujeito à análise. Consulte as condições.\n\nE por último, o valor contratado não impacta no seu limite de compras. Legal né!"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_SAQUE_RAPIDO_CONTRACTOR",
+    "messages": {
+      "texts": [
+        "String, você pode contratar o Saque Rápido aqui mesmo pelo app do Orbi Bank \uD83D\uDE09\n\nPara isso, acesse o item “Saque Rápido” na tela inicial do app do Orbi Bank.\n\nAli você pode verificar o valor pré-aprovado para contratação, as condições de parcelamento e as informações sobre como funciona o empréstimo pessoal.\n\nPara contratar é só selecionar a opção “Ver detalhes”, seguir o passo a passo da simulação (definindo o valor do empréstimo e o parcelamento).\n\nApós a autorização da contratação do Saque Rápido, o valor será creditado em até 1 hora na sua conta do Orbi Bank \uD83C\uDF89\n\nAh! O crédito é sujeito à análise. Consulte as condições."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_SAQUE_RAPIDO_DEADLINE_RECEIVE",
+    "messages": {
+      "texts": [
+        "String, você pode contratar o Saque Rápido aqui mesmo pelo app do Orbi Bank \uD83D\uDE09\n\nPara isso, acesse o item “Saque Rápido” na tela inicial do app do Orbi Bank.\n\nAli você pode verificar o valor pré-aprovado para contratação, as condições de parcelamento e as informações sobre como funciona o empréstimo pessoal.\n\nPara contratar é só selecionar a opção “Ver detalhes”, seguir o passo a passo da simulação (definindo o valor do empréstimo e o parcelamento).\n\nApós a autorização da contratação do Saque Rápido, o valor será creditado em até 1 hora na sua conta do Orbi Bank \uD83C\uDF89\n\nAh! O crédito é sujeito à análise. Consulte as condições."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_SAQUE_RAPIDO_RATE",
+    "messages": {
+      "texts": [
+        "String, o Saque Rápido tem uma taxa de juros máxima de 15,90% ao mês.\n\nEssa taxa, assim como outros encargos, pode variar de acordo com as políticas de crédito. \n\nAh! Antes de contratar o Saque Rápido confira as informações que aparecem na simulação do empréstimo pessoal \uD83D\uDE09"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_SAQUE_RAPIDO_INSTALLMENT",
+    "messages": {
+      "texts": [
+        "String, você pode parcelar o Saque Rápido em até 15 vezes \uD83D\uDE32 dependendo do valor contratado.\n\nBora dar aquela forcinha no orçamento \uD83D\uDE09"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_SAQUE_RAPIDO_PAYMENT_INSTALLMENTS",
+    "messages": {
+      "texts": [
+        "String, você pode parcelar o Saque Rápido em até 15 vezes \uD83D\uDE32 dependendo do valor contratado.\n\nBora dar aquela forcinha no orçamento \uD83D\uDE09"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_SAQUE_RAPIDO_PAYMENT_TIME",
+    "messages": {
+      "texts": [
+        "String, o pagamento das parcelas do Saque Rápido será cobrado na sua fatura do Meu Cartão.\n\nPara as contratações com depósito na conta do Orbi Bank a primeira cobrança será feita na segunda fatura. Ou seja, você contrata o Saque Rápido e vamos pular a próxima fatura para cobrar a primeira parcela \uD83D\uDE09"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_SAQUE_RAPIDO_CANCEL_CONTRACT",
+    "messages": {
+      "texts": [
+        "String, o pagamento das parcelas do Saque Rápido será cobrado na sua fatura do Meu Cartão.\n\nPara as contratações com depósito na conta do Orbi Bank a primeira cobrança será feita na segunda fatura. Ou seja, você contrata o Saque Rápido e vamos pular a próxima fatura para cobrar a primeira parcela \uD83D\uDE09"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_SAQUE_RAPIDO_MORE_0NE",
+    "messages": {
+      "texts": [
+        "Claro, String, o pagamento das parcelas do Saque Rápido será cobrado na sua fatura do Meu Cartão.\n\nPara as contratações com depósito na conta do Orbi Bank a primeira cobrança será feita na segunda fatura. Ou seja, você contrata o Saque Rápido e vamos pular a próxima fatura para cobrar a primeira parcela \uD83D\uDE09"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_SAQUE_RAPIDO_CHANCE_CONTRACT",
+    "messages": {
+      "texts": [
+        "String, infelizmente não é possível refinanciar, alterar o número de parcelas ou o valor contratado com o Saque Rápido."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_SAQUE_RAPIDO_ANTICIPATOR",
+    "messages": {
+      "texts": [
+        "String, você pode antecipar o pagamento de uma ou mais parcelas, ou até mesmo quitar, o Saque Rápido.\n\nPara isso, vá até a Lojas Renner de sua preferência e fale com um de nossos atendentes.\n\nSe preferir, entre em contato com a Central de Atendimento do Meu Cartão pelos números:\n\uD83D\uDC49 3004 5060 (Capitais e Regiões Metropolitanas);\n\uD83D\uDC49 0800 073 6637 (demais localidades) \n\nAh! Quando ligar escolha a opção “falar com um atendente”."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_SAQUE_RAPIDO_INTERFERE_LIMIT",
+    "messages": {
+      "texts": [
+        "String, limite do Saque Rápido não interfere no seu limite de compras do Meu Cartão ou do cartão virtual da conta do Orbi Bank.\n\nO Saque Rápido possui um limite pré-aprovado apenas para a contratação do empréstimo pessoal."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_SAQUE_RAPIDO_APROVED_LIMIT",
+    "messages": {
+      "texts": [
+        "String, o limite pré-aprovado de Saque Rápido é um valor disponível para você conforme as nossas políticas internas de crédito.\n\nAo solicitar a simulação da contratação, a sua proposta passa por uma análise de crédito externa, podendo ou não ser aprovada."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_SAQUE_RAPIDO_INCREASE_LIMIT",
+    "messages": {
+      "texts": [
+        "String, o limite pré-aprovado de Saque Rápido é um valor disponível para você conforme as nossas políticas internas de crédito.\n\nPara  verificar a possibilidade de aumento de limite no valor do empréstimo, vá até a Lojas Renner de sua preferência e fale com um dos nossos atendentes."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_PIX_NOT_RECOGNIZE",
+    "messages": {
+      "texts": [
+        "Olha só String, caso você não reconheça algum débito ou crédito Pix na sua conta do Orbi Bank digite “atendimento”.\n\nVocê vai falar com um dos nossos especialistas por aqui mesmo!\n\nVamos verificar o que aconteceu e abrir o processo de contestação, se for o caso \uD83D\uDE09"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_PIX_CONSULT_PIX_LIMIT",
+    "messages": {
+      "texts": [
+        "String, você pode consultar os seus limites para transações Pix acessando o item “Pix”, aqui no app do Orbi Bank.\n\nDepois é só selecionar a opção “Meus Limites” \uD83D\uDE09\n\nAh! Importante \uD83D\uDC47 \n\nLimite Diurno: é o valor total máximo para transações feitas entre às 6 horas da manhã até às 19:59 da noite. \n\nO valor máximo estabelecido para transações nesse período é de R$ 10.000,00.\n\nLimite Noturno: é o valor total máximo para transações feitas entre às 20 horas da noite até às 05:59 da manhã. \n\nO limite para transações noturnas, entre pessoas físicas, é de R$ 1.000,00 conforme regras do Banco Central.\n"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_PIX_CHANGE_PIX_LIMIT",
+    "messages": {
+      "texts": [
+        "String, você pode alterar os seus limites para transações Pix acessando o item “Pix”, aqui no app do Orbi Bank.\n\nDepois é só selecionar a opção “Meus Limites” \uD83D\uDE09\n\nVocê pode definir o valor total máximo para transações feitas no período diurno (entre às 6 horas da manhã até às 19:59 da noite) e noturno (entre às 20 horas da noite até às 05:59 da manhã).\n\nAh! O valor solicitado não pode ultrapassar o valor total máximo definido pela Realize CFI. \n\nAs solicitações de aumento de limite passarão por análise e serão respondidas no prazo máximo de 48h."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_PIX_DUPLICITY_RECEIVED",
+    "messages": {
+      "texts": [
+        "String, se você recebeu um Pix duplicado é só realizar a devolução fazendo uma transferência para a conta de origem \uD83D\uDE09\n\n"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_PIX_DUPLICITY_DISCOUNT",
+    "messages": {
+      "texts": [
+        "String, se você  fez um Pix e o valor foi descontado mais de uma vez da sua conta do Orbi Bank é preciso solicitar o auxílio da nossa equipe de atendimento.\n\nPara isso digite “atendimento” que iremos verificar o que aconteceu e abrir o processo de contestação, se for o caso."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_RECOGNIZE",
+    "messages": {
+      "texts": [
+        "String, caso você não reconheça ou não tenha criado a conta do Orbi Bank  é preciso solicitar o auxilio da nossa equipe de atendimento.\n\nPara isso digite “atendimento” que iremos verificar o que aconteceu e abrir o processo de contestação, se for o caso."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_MOVEMENTS_WRONG",
+    "messages": {
+      "texts": [
+        "String, para qual destas situações você precisa de ajuda?"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_PIX_WRONG_MINOR_VALUE",
+    "messages": {
+      "texts": [
+        "String, se você fez um Pix no valor menor do que gostaria é só fazer uma nova transferência para completar o valor. \n\nVocê pode realizar quantos Pix desejar, a qualquer tempo, sem custo, para completar o valor da transação desejada ou combinada \uD83D\uDE09\n\nAh! Só precisa prestar atenção em relação aos limites diários de transferência.\n\nVocê pode alterar os limites diurnos e noturnos, mas, por motivos de segurança, precisa fazer isso com 24 horas de antecedência."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_PIX_WRONG_GREATER_VALUE",
+    "messages": {
+      "texts": [
+        "String, se você fez um Pix no valor maior do que gostaria o primeiro passo é tentar um acordo com o recebedor.\n\nO recebedor pode devolver do valor fazendo um Pix para você. \n\nO Banco Central recomenda que essas situações sejam tratadas diretamente entre pagador e recebedor."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_PIX_WRONG_RECIPIENT",
+    "messages": {
+      "texts": [
+        "String, a conta que recebeu o Pix por engano é:"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_PIX_WRONG_RECIPIENT_ORBIBANK",
+    "messages": {
+      "texts": [
+        "Nesse caso, digite “atendimento”. Um dos nossos especialistas vai buscar a devolução junto ao recebedor."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_PIX_WRONG_RECIPIENT_OTHERBANK",
+    "messages": {
+      "texts": [
+        "Se a conta destino não for uma conta do Orbi Bank não temos como intermediar. \n\nVocê precisará localizar o dono da conta destino e solicitar a devolução do valor transferido por engano.\n"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_PIX_WRONG_RECIPIENT_UNKNOWN",
+    "messages": {
+      "texts": [
+        "Para ver qual é o banco do recebedor, você deve acessar o seu “extrato”, aqui no app do Orbi Bank.\n\nDepois é só selecionar a transação que deseja contestar. \n\nOs dados bancários são exibidos logo abaixo do nome do destinatário.\n\nOlha só, essa informação é muito importante para seguirmos com o atendimento."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_PIX_WRONG_GIVE_BACK",
+    "messages": {
+      "texts": [
+        "String, para devolver um Pix é só fazer uma transferência para a conta de origem \uD83D\uDE09\n\nVocê pode realizar quantos Pix desejar, a qualquer tempo, sem custo, para completar o valor da transação desejada ou combinada \uD83D\uDE09\n\nAh! Só precisa prestar atenção em relação aos limites diários de transferência.\n\n"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_PIX_PROBLEMS_PAY",
+    "messages": {
+      "texts": [
+        "String, caso tenha ocorrido algum tipo de desacordo comercial é preciso buscar um acordo com o vendedor.\n\nExemplos de disputas comerciais:\n\n\uD83D\uDECD compras não processadas;\n\uD83D\uDCB0 divergências de valores;\n\uD83D\uDCE6 recebimento de produto diferente das especificações;\n✈ cancelamento de evento ou de reserva;\n☹ insatisfação com produto, entre outros.\n\nO Banco Central recomenda que essas situações sejam tratadas diretamente entre cliente e vendedor.\n\n\n"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_PIX_PROBLEMS_TICKET",
+    "messages": {
+      "texts": [
+        "String, se você pagou um boleto com Pix e não foi dada a baixa é preciso solicitar o auxilio da nossa equipe de atendimento.\n\nPara isso digite “atendimento” que iremos verificar o que aconteceu e abrir o processo de contestação, se for o caso.\n"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_PIX_PROBLEMS_ERROR",
+    "messages": {
+      "texts": [
+        "String, se ocorrer um erro quando você fizer um Pix, aguarde alguns segundos e tente fazer novamente a transferência ou pagamento.\n\nAh! Confira sempre a chave pix antes de fazer a operação. \n\nCuidado com erros de digitação das chaves ou transferências equivocadas.\n\n"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_MEUCARTAO_UNKNOWN",
+    "messages": {
+      "texts": [
+        "String, caso você não reconheça uma ou mais compras na sua fatura do Meu Cartão é preciso entrar em contato com a Central de Atendimento do Meu Cartão e falar com os nossos especialistas escolhendo a opção “Contestação” . \n\nAh! Os telefones da Central de Atendimento do Meu Cartão são 3004-5060 (capitais e regiões metropolitanas) e 0800 073 6637 (demais localidades)."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_MEUCARTAO_DUPLICATED",
+    "messages": {
+      "texts": [
+        "String, caso você não reconheça uma ou mais compras na sua fatura do Meu Cartão é preciso entrar em contato com a Central de Atendimento do Meu Cartão e falar com os nossos especialistas escolhendo a opção “Contestação” . \n\nAh! Os telefones da Central de Atendimento do Meu Cartão são 3004-5060 (capitais e regiões metropolitanas) e 0800 073 6637 (demais localidades)."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_MEUCARTAO_SOLICITATION",
+    "messages": {
+      "texts": [
+        "String, caso você não reconheça uma ou mais compras na sua fatura do Meu Cartão é preciso entrar em contato com a Central de Atendimento do Meu Cartão e falar com os nossos especialistas escolhendo a opção “Contestação” . \n\nAh! Os telefones da Central de Atendimento do Meu Cartão são 3004-5060 (capitais e regiões metropolitanas) e 0800 073 6637 (demais localidades)."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_MEUCARTAO_REVERSE",
+    "messages": {
+      "texts": [
+        "String, caso você não reconheça uma ou mais compras na sua fatura do Meu Cartão é preciso entrar em contato com a Central de Atendimento do Meu Cartão e falar com os nossos especialistas escolhendo a opção “Contestação” . \n\nAh! Os telefones da Central de Atendimento do Meu Cartão são 3004-5060 (capitais e regiões metropolitanas) e 0800 073 6637 (demais localidades)."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_MEUCARTAO_REVERSE_SELLER",
+    "messages": {
+      "texts": [
+        "String, caso o vendedor não tenha resolvido o problema, ou já tenha pedido o cancelamento, entre em contato com a Central de Atendimento do Meu Cartão e fale com os nossos especialistas escolhendo a opção “Controvérsia” . \n\nAh! Os telefones da Central de Atendimento do Meu Cartão são 3004-5060 (capitais e regiões metropolitanas) e 0800 073 6637 (demais localidades)."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_MEUCARTAO_REVERSE_SEARCH",
+    "messages": {
+      "texts": [
+        "String, tente resolver primeiro com o vendedor. \n\nCaso não seja possível, já tenha tentado ou pedido o cancelamento da compra, entre em contato com a Central de Atendimento do Meu Cartão e fale com os nossos especialistas escolhendo a opção “Controvérsia” . \n\nAh! Os telefones da Central de Atendimento do Meu Cartão são 3004-5060 (capitais e regiões metropolitanas) e 0800 073 6637 (demais localidades)."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_ACTIVATE_CARD",
+    "messages": {
+      "texts": [
+        "String, você pode ativar o cartão virtual do Meu Cartão para fazer as suas compras.\n\nPara ativar o cartão virtual do Meu Cartão é só acessar a seção “Cartões” e depois selecionar a imagem do Meu Cartão. \n\nDepois acesse o item “Cartão Virtual do Meu Cartão” e selecione “Bora ativar o cartão!”\n\nAgora, se você quiser usar o saldo da sua conta do Orbi Bank para fazer compras ou pagamentos, utilize o Pix como meio de pagamento.\n\nEm breve, você também poderá contar com o cartão da conta do Orbi Bank \uD83D\uDE09"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_BUY_WITH_ORBIBANK",
+    "messages": {
+      "texts": [
+        "String, neste momento, a conta do Orbi Bank não possui cartão de débito. \n\nPara usar o saldo da sua conta do Orbi Bank em compras ou pagamentos, utilize o Pix como meio de pagamento.\n\nAh! Você pode sempre contar com o Meu Cartão para as suas compras a crédito."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_PIX_VAREJO_BUY_USING_QRCODE",
+    "messages": {
+      "texts": [
+        "String, antes de te responder, tira uma dúvida pra gente: você quer pagar com pix uma compra feita numa loja física da Renner ou Camicado OU no app das Lojas Renner?"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_PIX_VAREJO_BUY_ABOUT_PAYMENT",
+    "messages": {
+      "texts": [
+        "String, você pode pagar as suas compras nas Lojas Renner e Camicado usando o Pix \uD83E\uDD17\n\nNa hora de pagar as suas compras é só avisar o atendente. Ele vai gerar um QR Code, ali no monitor do caixa mesmo.\n\nDepois é só abrir o app do seu banco e entrar na área do Pix.\n\nPor fim, escolha a opção pagamento por QR Code e aproxime o celular para fazer a leitura do QR Code e pronto!\n\nO pagamento será debitado diretamente da sua conta.\n\nAh! Você tem essa funcionalidade disponível aqui no app do Orbi Bank. \uD83D\uDE09 \n\nÉ só acessar o menu de Pix."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_PIX_VAREJO_BUY_ABOUT_PAYMENT_APP",
+    "messages": {
+      "texts": [
+        "String, você pode comprar no app das Lojas Renner ou Camicado e pagar com o Pix.\n\nÉ só selecionar o Pix quando for pagar as suas compras.\n\nDepois clique em “Copiar código do Pix” ou “Copiar código” e colar na sessão Pix lá no app da sua instituição financeira.\n\nO processo é rápido, simples e seguro. \n\nAh! Lembrando que você pode pagar usando o app do Orbi Bank.\n\nÉ só acessar o menu Pix, aqui no nosso app e pagar usaando o saldo da sua conta do Orbi Bank \uD83D\uDE09\n"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_PIX_VAREJO_PAYMENT",
+    "messages": {
+      "texts": [
+        "String, você pode comprar no app das Lojas Renner ou Camicado e pagar com o Pix.\n\nÉ só selecionar o Pix quando for pagar as suas compras.\n\nDepois clique em “Copiar código do Pix” ou “Copiar código” e colar na sessão Pix lá no app da sua instituição financeira.\n\nO processo é rápido, simples e seguro. \n\nAh! Lembrando que você pode pagar usando o app do Orbi Bank.\n\nÉ só acessar o menu Pix, aqui no nosso app e pagar usaando o saldo da sua conta do Orbi Bank \uD83D\uDE09\n"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_PIX_VAREJO_PAYMENT_ERROR",
+    "messages": {
+      "texts": [
+        "String, QR Code é um link com as informações da chave Pix e o valor da sua compra, por exemplo.\n\nPor motivo de segurança o QR Code do Pix pode ter um tempo de validade.\n\nO tempo de validade do QR Code pode variar conforme o estabelecimento comercial.\n\nSe você estiver fazendo uma compra num site ou app, copie novamente o código e repita a operação.\n\nCaso você esteja fazendo uma compra em uma loja física, peça ajuda para o atendente da loja.\n\nAh! Você pode fazer as suas compras nas Lojas Renner e Camicado e pagar usando o Pix.\n\nÉ só pedir para o atendente na hora do pagamento \uD83D\uDE09"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_OPEN_FINANCE_ASK_ABOUT",
+    "messages": {
+      "texts": [
+        "String, o Orbi Bank está no Open Finance!\n\nCom o Open Finance você pode compartilhar os seus dados financeiros com diferentes instituições. \n\nDessa forma, esse banco ou financeira pode oferecer produtos e serviços que sejam mais interessantes para você.\n\nAh! somente instituições autorizadas pelo Banco Central participam do Open Finance. \n\nE o melhor: \nvocê decide quando, com quem e quais dados você vai compartilhar ☺️"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_OPEN_FINANCE_IS_SAFE",
+    "messages": {
+      "texts": [
+        "String, o Open Finance é seguro.\n\nAs instituições participantes do Open Finance são reguladas pelo Banco Central do Brasil.\n\nElas precisam atender altos padrões de segurança.\n\nTambém são responsáveis pela segurança, sigilo, integridade dos dados e serviços compartilhados. \n\nTodas as transações devem obedecer à Lei do Sigilo Bancário, à LGPD (Lei Geral de Proteção de Dados) e todas as normas e determinações do Banco Central do Brasil.\n\nAh! Nenhuma instituição pode fazer o compartilhamento ou obter o seu histórico financeiro sem a sua autorização. \n\nVocê compartilha e descompartilha as suas informações financeiras a qualquer momento. Tudo pelo Internet Banking ou app do seu banco.\n\nAcesse para saber mais:\n\nLei do Sigilo Bancário: (http://www.planalto.gov.br/ccivil_03/leis/lcp/lcp105.htm)\n\nLGPD - Lei Geral de Proteção de Dados: (http://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm)"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_OPEN_FINANCE_DATA_CONTROL",
+    "messages": {
+      "texts": [
+        "String, o controle de dados está nas suas mãos.\n\nAs instituições financeiras só podem receber ou enviar informações se você autorizar. \n\nSem a sua autorização não tem intercâmbio de dados. \n\nO controle dos dados enviados é administrado e escolhido por você.\n\nLembrando: Nenhuma instituição pode fazer o compartilhamento ou obter o seu histórico financeiro sem a sua autorização. \n\nVocê compartilha e descompartilha as suas informações financeiras a qualquer momento. Tudo pelo Internet Banking ou app do seu banco.\n"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_OPEN_FINANCE_INFORMATION_FOR_OTHER_BANK",
+    "messages": {
+      "texts": [
+        "String, após a sua autorização, a outra instituição financeira vai receber as informações da sua instituição exclusivamente pelos canais eletrônicos das instituições.\n\nPor exemplo, você poderá compartilhar o seu histórico de movimentações financeiras com outra instituição e obter um financiamento com taxas melhores \uD83D\uDE09\n\nAh! Nenhuma instituição pode fazer o compartilhamento ou obter o seu histórico financeiro sem a sua autorização. \n\nVocê compartilha e descompartilha as suas informações financeiras a qualquer momento. Tudo pelo Internet Banking ou app do seu banco.\n"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_OPEN_FINANCE_BENEFITS",
+    "messages": {
+      "texts": [
+        "String, a principal vantagem do Open Finance é que você ganha mais controle da sua vida financeira.\n\nVocê ganha autonomia e liberdade para escolher a instituição financeira que oferece os melhores produtos e serviços.\n\nJá as instituições financeiras ganham a oportunidade de conhecer melhor o seu perfil e oferecer soluções personalizadas.\n"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_OPEN_FINANCE_DATA_SHARE",
+    "messages": {
+      "texts": [
+        "String, através do Open Finance você pode compartilhar os seus dados cadastrais, financeiros e autorizar pagamentos utilizando o Pix sem a necessidade de acessar o app da conta do Orbi Bank.\n\nVocê faz a compra apenas com a sua chave Pix.\n\nAh! As transações só podem ser feitas se você autorizar! \n\nCom o Open Finance você está no controle \uD83D\uDE0A"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_OPEN_FINANCE_AUTH_DATA_SHARE",
+    "messages": {
+      "texts": [
+        "String,  a autorização do compartilhamento dos dados no Open Finance começa por você!\n\nA autorização é um processo 100% online e gratuito.\n\nVocê pode escolher com quem e por quanto tempo deseja compartilhar seus dados, podendo cancelar a qualquer momento que desejar. \n\nAh! Lembrando que essa solução está disponível no app Renner, e estamos trabalhando para logo estar no app do Orbi Bank!"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_OPEN_FINANCE_AUTH_DATA_SHARE_TO_OTHER_BANK",
+    "messages": {
+      "texts": [
+        "String, os passos para enviar os seus dados para outra instituição são bem simples: \n\n1) Entre no app do Orbi Bank e, depois de acessar com login e senha, procure a seção do Open Finance;\n2) Dentro da seção do Open Finance,  selecione a opção Novo Compartilhamento; \n4) Você vai poder consultar os Termos de Uso e a Política de Privacidade e Proteção de Dados e, ao continuar, estará aceitando e concordando com essas condições;\n5) Após selecionar a opção de Novo Compartilhamento, escolha a instituição que você deseja compartilhar os dados da sua conta Orbi Bank. \n\nNão esqueça de verificar se as informações da instituição estão certinhas; \n\n6) Por fim, é só entrar no app da instituição recebedora dos dados e confirmar que você permite a ação. \n \nProntinho, agora você consegue ter melhores benefícios de crédito e valorização do cliente!"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_OPEN_FINANCE_AUTH_DATA_SHARE_TO_ORBI",
+    "messages": {
+      "texts": [
+        "String, os passos para compartilhar os dados de outra instituição conosco são bem simples: \n\n1) Entre no app ou home banking da instituição iniciadora, ou seja, aquela que irá compartilhar seus dados com o Orbi Bank;\n2) Depois de acessar com login e senha, procure a seção do Open Finance;\n3) Dentro da seção do Open Finance,  selecione a opção Novo Compartilhamento ou Compartilhar seus dados com outra instituição. \n4) Você vai poder consultar os Termos de Uso e a Política de Privacidade e Proteção de Dados e, ao continuar, estará aceitando e concordando com essas condições;\n5) Após selecionar a opção de Novo Compartilhamento, escolha a instituição “Realize”. \n\nNão esqueça de verificar se as informações da instituição estão certinhas; \n\n6) Depois valide os seus dados de compartilhamento e escolha por quanto tempo esses dados poderão ser compartilhados; \n7) Por fim, é só entrar na instituição recebedora dos dados, ou seja, no app do Orbi Bank, e confirmar que você permite o compartilhamento. \n \nProntinho, agora você consegue ter melhores benefícios de crédito e valorização do cliente!"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_OPEN_FINANCE_PIX_DIFFERENCE",
+    "messages": {
+      "texts": [
+        "String, com o Pix você faz transferências e pagamentos a qualquer momento de forma instantânea. \n\nJá com o Open Finance você pode autorizar que outros apps ou sites façam um Pix utilizando o saldo da sua conta do Orbi Bank.\n\nPor exemplo, você pode fazer uma compra pela internet e fazer o pagamento usando apenas uma de suas chaves Pix da conta do Orbi Bank.\n\nAh! As transações só podem ser feitas se você autorizar! \n\nCom o Open Finance você está no controle \uD83D\uDE0A"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_OPEN_FINANCE_PIX_IS_PART",
+    "messages": {
+      "texts": [
+        "String, com o Open Finance você pode autorizar a realização de pagamentos utilizando as suas chaves Pix sem precisar acessar a conta do Orbi Bank.\n\nPor exemplo, você pode autorizar um app de gestão de contas bancárias a fazer um pix utilizando o saldo da sua conta do Orbi Bank.\n\nAh! As transações só podem ser feitas se você autorizar! \n\nCom o Open Finance você está no controle \uD83D\uDE0A"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_OPEN_FINANCE_WITHOUT_APP_OR_INTERNET_BANKING",
+    "messages": {
+      "texts": [
+        "String, o Open Finance é executado apenas por meio de canais digitais, como aplicativos das instituições financeiras.\n\nLembre-se, nenhuma instituição pode fazer o compartilhamento ou obter o seu histórico financeiro sem a sua autorização. \n\nVocê controla o compartilhamento pelo Internet Banking ou app do seu banco.\n"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_OPEN_FINANCE_HAS_COST",
+    "messages": {
+      "texts": [
+        "String, não existe uma cobrança extra nas operações de pagamento através do Open Finance."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_OPEN_FINANCE_HAS_COST",
+    "messages": {
+      "texts": [
+        "String, não existe uma cobrança extra nas operações de pagamento através do Open Finance."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_OPEN_FINANCE_JELP_CHANNELS",
+    "messages": {
+      "texts": [
+        "String, para mais informações ou ajuda sobre o Open Finance procure um de nossos canais de atendimento:\n\nO nosso SAC:\n0800 600 6601\nAqui o atendimento é 24 horas, todos os dias.\n\nVocê pode solicitar atendimento aqui, no nosso chat digitando “quero atendimento”.\n\nO horário de atendimento por aqui funciona em dias úteis e sábados, das 9h às 18h.\n\nAh! caso o seu problema ainda não tenha sido resolvido, conte sempre com a nossa ouvidoria\n0800 727 0127\n\nHorário de atendimento:\nEm dias úteis, das 10h às 16h."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_CACHBACK_WIN",
+    "messages": {
+      "texts": [
+        "String, para mais informações ou ajuda sobre o Open Finance procure um de nossos canais de atendimento:\n\nO nosso SAC:\n0800 600 6601\nAqui o atendimento é 24 horas, todos os dias.\n\nVocê pode solicitar atendimento aqui, no nosso chat digitando “quero atendimento”.\n\nO horário de atendimento por aqui funciona em dias úteis e sábados, das 9h às 18h.\n\nAh! caso o seu problema ainda não tenha sido resolvido, conte sempre com a nossa ouvidoria\n0800 727 0127\n\nHorário de atendimento:\nEm dias úteis, das 10h às 16h."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_ESTILO_ORBI_ASK_ABOUT",
+    "messages": {
+      "texts": [
+        "String, o Estilo Orbi é o programa de benefícios das Lojas Renner, YouCom, Ashua e Camicado.\n\nAo fazer parte do nosso programa você acumula pontos e pode alcançar categorias exclusivas. \n\nVocê também tem muito mais benefícios ao comprar nas nossas lojas.\n \nAh! O Estilo Orbi é totalmente gratuito, você não paga nada para participar do programa \uD83D\uDE09"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_ESTILO_ORBI_NEED_PAYMENT",
+    "messages": {
+      "texts": [
+        "String, o Estilo Orbi é totalmente gratuito \n\nVocê não paga nada para participar do programa."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_ESTILO_ORBI_UNREGISTRED_POINTS",
+    "messages": {
+      "texts": [
+        "String, neste momento apenas as compras feitas nas Lojas Renner, Ashua, Camicado e Youcom geram pontos no programa Estilo Orbi \uD83D\uDE09"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_ESTILO_ORBI_PARTNERS",
+    "messages": {
+      "texts": [
+        "String, as lojas que participam do programa Estilo Orbi são: Lojas Renner, Ashua, Camicado e Youcom \uD83D\uDE09"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_ESTILO_POINTS",
+    "messages": {
+      "texts": [
+        "String, um ponto é a nossa unidade de medida, onde a cada R$ 1,00 gasto ou movimentado nas lojas participantes do programa.\n\nCada R$ 1,00 gasto ou movimentado corresponde a 1 ponto ganho.\n\nAh! Os pontos não têm valor monetário. Não dá para trocar pontos por dinheiro, por exemplo.\n\nTambém não dá para transferir para outras pessoas, mesmo que de graça.\n\nOs pontos que você acumula vão desbloquear benefícios conforme a sua categoria.\n\nFique de olho no email que você se cadastrou. Vamos te manter informado por lá \uD83D\uDE09"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_ESTILO_CATEGORIES",
+    "messages": {
+      "texts": [
+        "String, no programa de benefícios Estilo Orbi você pode ser: Cliente Conecta, Cliente Inspira, Cliente Impressiona ou Cliente Arrasa."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_ESTILO_ACCUMULATE_POINTS",
+    "messages": {
+      "texts": [
+        "String, você acumula pontos comprando nas lojas físicas, das Lojas Renner, Camicado e Youcom das cidades de São José dos Campos/SP, Sorocaba/SP e Curitiba/PR, e no e-commerce das Lojas Renner, Camicado e Youcom.\n\nPara que os pontos do Estilo Orbi sejam registrandos é necessário informar o CPF do titular no momento da compra.\n\nAh! Não é possível incluir o CPF depois de emitido o cupom fiscal ou de efetuada a transação financeira.\n"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_ESTILO_POINTS_VALIDITY",
+    "messages": {
+      "texts": [
+        "String, os pontos obtidos no Estilo Orbi têm validade de 12 meses.\n\nAh! Importante, o prazo conta a partir do momento que é registrado."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_ESTILO_TRANSFERABLE_POINTS",
+    "messages": {
+      "texts": [
+        "String, você não pode transferir ou compartilhar os pontos com outras pessoas, mesmo que de graça."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_ESTILO_EXCHANGE_POINTS",
+    "messages": {
+      "texts": [
+        "String, os pontos são de uso exclusivo do programa Estilo Orbi.\n\nNão é possível trocar pontos por produtos.\n\nOs pontos do programa Estilo Orbi geram benefícios. \n\nOu seja, quanto mais pontos acumulados, mais alta a sua categoria e maior seus benefícios."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_ESTILO_EXPIRED_POINTS",
+    "messages": {
+      "texts": [
+        "String, infelizmente depois que os pontos expiram eles não podem ser recuperados \uD83D\uDE15"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_ESTILO_CHANGE_CATEGORY",
+    "messages": {
+      "texts": [
+        "String, a mudança de categoria acontece conforme a quantidade de pontos ocumulados no programa de benefícios Estilo Orbi.\n\nSão 4 categorias:\n\nConecta: categoria inicial. Quando você se cadastra no Programa de Benefícios Estilo Orbi você inicia neste nível. Os pontos necessários para fazer parte desta categoria são 0 até 399 pontos;\n\nInspira: clientes com 400 a 1499 pontos;\n\nImpressiona: clientes que têm de 1500 a 3499 pontos;\n\nArrasa: clientes com 3500 ou mais pontos.\n"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_ESTILO_CHANGE_CATEGORY",
+    "messages": {
+      "texts": [
+        "String, a mudança de categoria acontece conforme a quantidade de pontos ocumulados no programa de benefícios Estilo Orbi.\n\nSão 4 categorias:\n\nConecta: categoria inicial. Quando você se cadastra no Programa de Benefícios Estilo Orbi você inicia neste nível. Os pontos necessários para fazer parte desta categoria são 0 até 399 pontos;\n\nInspira: clientes com 400 a 1499 pontos;\n\nImpressiona: clientes que têm de 1500 a 3499 pontos;\n\nArrasa: clientes com 3500 ou mais pontos.\n"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_ESTILO_MY_CATEGORY",
+    "messages": {
+      "texts": [
+        "String, sempre vamos avisar quando a sua categoria de benefícios no Estilo Orbi mudar.\n\nAh! Fique de olho no email que você se cadastrou. Vamos te manter informado por lá \uD83D\uDE09"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_ESTILO_CONECTA_BENEFITS",
+    "messages": {
+      "texts": [
+        "String, Cliente Conecta tem:\n\nPromoções exclusivas: desconto exclusivo em produtos selecionados, atrelados ao CPF do participante;\n\nNews de Tendências: recebimento semanal de conteúdo digital de moda e lifestyle, com apresentação de tendências atuais, com correlação com produtos oferecidos pela Renner e subsidiárias.\n"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_ESTILO_INSPIRA_BENEFITS",
+    "messages": {
+      "texts": [
+        "String, Cliente Inspira tem:\n\nPromoções exclusivas: desconto exclusivo em produtos selecionados, atrelados ao CPF do Participante;\n\nNews de Tendências: recebimento semanal de conteúdo digital de moda e lifestyle, com apresentação de tendências atuais, com correlação com produtos oferecidos pela Renner e subsidiárias;\n\nPré-venda de coleção: acesso exclusivo, de forma antecipada, a coleções e produtos oferecidos, com opção de pré-venda."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_ESTILO_IMPRESSIONA_BENEFITS",
+    "messages": {
+      "texts": [
+        "String, Cliente Impressiona tem:\n\nPromoções exclusivas: desconto exclusivo em produtos selecionados, atrelados ao CPF do Participante;\n\nNews de Tendências: recebimento semanal de conteúdo digital de moda e lifestyle, com apresentação de tendências atuais, com correlação com produtos oferecidos pela Renner e subsidiárias;\n\nPré-venda de coleção: acesso exclusivo, de forma antecipada, a coleções e produtos oferecidos, com opção de pré-venda;\n\nFrete Grátis E-commerce: frete grátis, na modalidade “envio normal”, para compras feitas no e-commerce da Renner, em produtos vendidos e entregues pelas Lojas Renner e Ashua, ou no e-commerce Youcom em produtos vendidos e entregues pela Youcom, e no e-commerce Camicado em produtos vendidos e entregues pela Camicado. Os valores mínimos de compra para obtenção do benefícios estão descritos na página (https://seuestiloorbi.com.br);\nAntecipação de promoções: acesso exclusivo as Lojas Renner e suas subsidiárias, mediante aviso prévio, em lojas selecionadas, em períodos predeterminados.\n\nAcesso antecipado a produtos de coleções limitadas: acesso exclusivo, de forma antecipada, a coleções e produtos limitados, com opção de pré-venda."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_ESTILO_ARRASA_BENEFITS",
+    "messages": {
+      "texts": [
+        "String, Cliente Arrasa tem:\n\nPromoções exclusivas: desconto exclusivo em produtos selecionados, atrelados ao CPF do Participante;\n\nNews de Tendências: recebimento semanal de conteúdo digital de moda e lifestyle, com apresentação de tendências atuais, com correlação com produtos oferecidos pela Renner e suas subsidiárias;\n\nPré-venda de coleção: acesso exclusivo, de forma antecipada, a coleções e produtos oferecidos, com opção de pré-venda;\n\nFrete Grátis E-commerce: frete grátis, na modalidade “envio normal”, para compras feitas no e-commerce da Renner, em produtos vendidos e entregues pelas Lojas Renner e Ashua, ou no e-commerce Youcom em produtos vendidos e entregues pela Youcom, e no e-commerce Camicado em produtos vendidos e entregues pela Camicado. Os valores mínimos de compra para obtenção do benefícios em cada marca participante estão descritos na página (https://seuestiloorbi.com.br);\n\nAntecipação de promoções: acesso antecipado a campanhas promocionais mediante seleção do programa e comunicação prévia aos Clientes Participantes;\n\nAcesso antecipado a produtos de coleções limitadas: acesso exclusivo, de forma antecipada, a coleções e produtos limitados, com opção de pré-venda;\n\nAntecipação de abertura de loja: acesso exclusivo a filiais da Lojas Renner e suas subsidiárias (exceto a Realize), mediante aviso prévio, em lojas selecionadas, em períodos predeterminados.\n\nConvite para Eventos: convite para eventos exclusivos de lançamento de coleções e início de campanhas promocionais."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_ESTILO_RECOVER_PASSWORD",
+    "messages": {
+      "texts": [
+        "String, para recuperar a senha de acesso ao portal Estilo Orbi acesse: (https://seuestiloorbi.com.br)\n\nDepois siga os seguintes passos: \n\n1) Clique em “entre ou cadastre-se” no canto superior direito da página;\n\n2) Em seguida, clique em “login” no canto superior direito;\n\n3) Por último clique em “esqueci minha senha” e coloque seu CPF e email para recuperar sua senha.\n\nVocê receberá um email com um link para alteração da senha de acesso ao portal do Orbi Bank \uD83D\uDE09\n"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_ESTILO_BENEFITS_LIMIT",
+    "messages": {
+      "texts": [
+        "String, os benefícios do Estilo Orbi podem ser usados à vontade.\n\nAqui não existe limite \uD83D\uDE0D"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_ESTILO_LOGIN_PASSWORD",
+    "messages": {
+      "texts": [
+        "String, para acessar o portal Estilo Orbi (https://seuestiloorbi.com.br) você deve utilizar o seu CPF como login e a senha cadastrada no nosso portal \uD83D\uDE09"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_ESTILO_ANOTHER_QUESTIONS",
+    "messages": {
+      "texts": [
+        "String, fique de olho no email que você cadastrou no portal Estilo Orbi (seuestiloorbi.com.br) \n\nÉ através desse email que vamos informar os seus pontos no programa e as nossas promoções.\n\nTambém vamos mandar promoções via SMS \uD83D\uDE09\n\nAinda tem dúvidas? Acesse o site: (http://atendimento.lojasrenner.com.br/hc/pt-br/requests/new)\n\nDepois siga os seguintes passos: \n\n1) Clique na opção de “Loja Virtual”;\n\n2) Em seguida clique em “Dúvidas ou reclamações”;\n\n3) Por último acesse \"Estilo Orbi\".\n\nNossa equipe está pronta para atender você \uD83E\uDD17"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_CARTAOORBIBANK_HAS_CARD",
+    "messages": {
+      "texts": [
+        "String, a sua conta do Orbi Bank possui um cartão múltiplo. \n\nOu seja, você tem a função crédito e débito no mesmo cartão.\n\nVocê usa o saldo da sua conta do Orbi Bank em compras ou pagamentos e ainda conta com o seu limite para compras a crédito."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_CARTAOORBIBANK_ACTIVATE_CARD",
+    "messages": {
+      "texts": [
+        "String, para ativar o cartão virtual do Orbi Bank é só acessar a seção “Cartões”.\n\nDepois acesse o item “Cartão Virtual Orbi Bank” e selecione “Bora ativar o cartão!”\n\nCom o cartão virtual do Orbi Bank você faz compras a crédito em sites de compras, apps e serviços online diversos.\n\nTudo com a segurança do cartão virtual que pode ser bloqueado ou desbloqueado sempre que você desejar \uD83D\uDE09\n"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_CARTAOORBIBANK_BUY_WITH_ORBIBANK",
+    "messages": {
+      "texts": [
+        "String, a sua conta do Orbi Bank possui um cartão múltiplo. \n\nOu seja, você tem a função crédito e débito no mesmo cartão.\n\nVocê usa o saldo da sua conta do Orbi Bank em compras ou pagamentos e ainda conta com o seu limite para compras a crédito.\n\nLegal, né!\n"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_CARTAOORBIBANK_HOW_LIMIT_UPGRADE",
+    "messages": {
+      "texts": [
+        "String, neste momento não é possível solicitar o aumento de limite de compra do cartão do Orbi Bank.\n\nEm breve, você poderá contar com essa facilidade aqui no nosso app \uD83D\uDE09"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_CARTAOORBIBANK_ASK_ABOUT_GENERAL",
+    "messages": {
+      "texts": [
+        "String, cartão virtual  do Orbi Bank é um cartão confiável e prático.\n\nO cartão virtual fica aqui no nosso app e você faz compras a crédito exclusivamente pela internet e sem a necessidade de um cartão físico.\n\nTudo com a segurança do cartão virtual que pode ser ativado ou desativado sempre que você desejar.\n\nAgora, se você quiser fazer compras ou pagamentos utilizando o saldo da sua conta do Orbi Bank é necessário usar o seu cartão físico na função débito ou, se preferir, fazer um Pix \uD83D\uDE09\n"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_CARTAOORBIBANK_CHOICE_BANK",
+    "messages": {
+      "texts": [
+        "String, para acompanhar as movimentações feitas com o cartão Orbi Bank é só acessar a seção “Cartões”.\n\nTodas as movimentações financeiras realizadas com o cartão Orbi Bank estão disponíveis na área de “Últimas transações” \uD83E\uDD17"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_CARTAOORBIBANK_WITHDRAW",
+    "messages": {
+      "texts": [
+        "String, neste momento ainda não é possível fazer saques em dinheiro da conta do Orbi Bank.\n\nMas temos uma dica para dar: você pode fazer um Pix para outra conta que tenha saque disponível. Isso fica entre nós, viu? \uD83D\uDE09"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_CARTAOORBIBANK_CLIENT_INFORMATION",
+    "messages": {
+      "texts": [
+        "String, para atualizar o seu nome de preferência, foto, email, telefone celular, endereço, nome da mãe ou seus dados financeiros você precisa acessar a seção “Meu Orbi”. \n\nÉ aquele ícone com a silhueta de uma pessoa, sabe? Fica no canto superior esquerdo do nosso app. \n\nDepois é só entrar no item “Perfil” e atualizar seus dados.\n"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_CARTAOORBIBANK_CARD_INFOS",
+    "messages": {
+      "texts": [
+        "String, você pode ativar e visualizar o cartão virtual do Orbi Bank para fazer as suas compras.\n\nPara ativar o cartão virtual do Orbi Bank é só acessar a seção “Cartões”.\n\nDepois acesse o item “Cartão Virtual do Orbi Bank” e selecione “Bora ativar o cartão!”\n\nDepois de informar a sua senha transacional (aquela que você utiliza para realizar suas compras), você visualiza todos os dados do cartão virtual do Orbi Bank.\n\nOs dados do cartão virtual do Orbi Bank que você vai visualizar são: nome do titular, número do cartão, data de vencimento e código de segurança.\n\nCom o cartão virtual do Orbi Bank você faz compras a crédito em sites de compras, apps e serviços online diversos.\n\nTudo com a segurança do cartão virtual que pode ser bloqueado ou desbloqueado sempre que você desejar \uD83D\uDE09\n"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_CARTAOORBIBANK_FINANCIAL_MOVEMENTS_HISTORIC",
+    "messages": {
+      "texts": [
+        "String, você pode acessar o histórico de faturas do cartão Orbi Bank pelo nosso app.\n\nPara acessar o histórico de faturas do cartão do Orbi Bank é só acessar a seção “Cartões”.\n\nEm seguida, acesse o item “Faturas”. Lá será exibido o seu histórico completo de faturas \uD83E\uDD17"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_CARTAOORBIBANK_ABOUT_ORBI_BANK",
+    "messages": {
+      "texts": [
+        "String, Orbi Bank chegou para combinar com você. E está só começando!\n\nNascemos para ajudar você a estar no controle e realizar o que deseja! E tudo isso você já pode aproveitar através da conta digital, cashback e outras facilidades. \n\nEmbarque e curta esse universo com a gente!"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_CARTAOORBIBANK_BLOCK_CARD_CHOICE",
+    "messages": {
+      "texts": [
+        "String, você pode bloquear o cartão virtual da conta do Orbi Bank a qualquer momento!\n\nPara bloquear o seu cartão virtual do cartão do Orbi Bank é só acessar a seção “Cartões”.\n\nDepois acesse “Cartão Virtual Orbi Bank”.\n\nAgora é só ativar a opção “Bloqueio temporário”.\n\nQuando quiser utilizar o cartão é só voltar na seção “Cartões”  e desbloquear o cartão virtual. \n\nLegal, né? É bem simples!\n"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_CARTAOORBIBANK_PAY_BILLS",
+    "messages": {
+      "texts": [
+        "String, neste momento não temos essa funcionalidade no nosso app.\n\nMas, garanto que logo logo você vai poder pagar as suas contas pelo app do Orbi Bank \uD83D\uDE09"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_CARTAOORBIBANK_FEATURES",
+    "messages": {
+      "texts": [
+        "String, você pode acessar algumas funcionalidades do Meu Cartão através do nosso app:\n\n\uD83D\uDCB0 consultar limite; \n\uD83D\uDCC5 data de vencimento da fatura;\n\uD83D\uDCC6 melhor data de compra;\n\uD83D\uDCD1 histórico de faturas;\n\uD83D\uDCDC consulta de faturas abertas e fechadas;\n\uD83D\uDCB5 gerar código de barras para pagamento; \n\uD83D\uDD12 bloqueio temporário do cartão virtual;\n\uD83D\uDECD pagar a sua fatura com saldo da conta do Orbi Bank e ter seu limite liberado na hora;\n\uD83D\uDCB5 parcelamento da fatura do Meu Cartão.\n\nLegal, né? Todas essas funcionalidades estão disponíveis para você na seção “Cartões” \uD83D\uDE09\n\n\nQuais funcionalidades do MC estão disponíveis no app Orbi?"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_CARTAOORBIBANK_PAY_BLOCK_CARD",
+    "messages": {
+      "texts": [
+        "String, não se preocupe. Você pode seguir usando o saldo da conta para compras, pagamentos e transferências utilizando a função débito ou Pix.\n\nApenas a função crédito do cartão Orbi Bank é bloqueada \uD83D\uDE09"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_CARTAOORBIBANK_INVOICE_PAYMENT_PAY",
+    "messages": {
+      "texts": [
+        "String, você pode pagar a sua fatura do cartão Orbi Bank utilizando o saldo da sua conta.\n\nPara pagar a sua fatura do cartão Orbi Bank com o saldo da sua conta é só acessar “Ver Fatura”. Ali na tela inicial do nosso app.\n\nDepois selecione “Pagar” onde diz “Fatura Fechada”.\n\nAgora é só escolher “Pagar com o saldo da conta” e informar o valor que você deseja pagar.\n\nAh! O seu limite de crédito será liberado em até 24 horas após a confirmação do pagamento."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_CARTAOORBIBANK_EXPIRATION_THROUGH_APP",
+    "messages": {
+      "texts": [
+        "String, você pode alterar a data de vencimento da sua fatura do cartão do Orbi Bank aqui pelo nosso app.\n\nPara alterar o vencimento da fatura do cartão do Orbi Bank é só acessar a seção “Cartões”.\n\nDepois acesse o item “Configurações” e selecione “Vencimento da fatura”\n\nAgora é só informar a nova data de vencimento e selecionar “Continuar”.\n\nPor fim, é só confirmar a alteração escolhendo a opção “Sim, quero alterar”."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_CARTAOORBIBANK_DELETED_VIRTUAL_CARD",
+    "messages": {
+      "texts": [
+        "String, não é possível excluir o cartão virtual do Orbi Bank.\n\nAh! Você pode bloquear o cartão virtual sempre que precisar e reativar quando for usar.\n\nTudo de forma simples, aqui no app do Orbi Bank \uD83D\uDE09"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_CARTAOORBIBANK_TRASACTIONAL_PASSWORD",
+    "messages": {
+      "texts": [
+        "String, não é possível excluir o cartão virtual do Orbi Bank.\n\nAh! Você pode bloquear o cartão virtual sempre que precisar e reativar quando for usar.\n\nTudo de forma simples, aqui no app do Orbi Bank \uD83D\uDE09"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_CARTAOORBIBANK_INVOICE_PAYMENT",
+    "messages": {
+      "texts": [
+        "String, você pode parcelar o pagamento da fatura do cartão Orbi Bank.\n\nPara fazer o parcelamento da sua fatura do cartão Orbi Bank é só acessar “Ver Fatura”, ali na tela inicial do nosso app.\n\nDepois selecione “Pagar” onde diz “Fatura Fechada”.\n\nAgora é só escolher “Parcelar fatura” e selecionar o parcelamento que você considera mais adequado.\n\nPor fim, selecione “Continuar” e defina se quer pagar com o “Saldo da conta” ou “Gerar um boleto”.\n\nApós a compensação do pagamento, o parcelamento será efetivado.\n\nAh! O seu limite de crédito será liberado em até 24 horas após a confirmação do pagamento."
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_CARTAOORBIBANK_CARD_ABROAD_ORBI",
+    "messages": {
+      "texts": [
+        "String, para você usar o cartão do Orbi Bank em viagem no exterior é preciso ativar o “Aviso viagem”, aqui no nosso app.\n\nPara ativar ou desativar o “Aviso viagem” é só acessar a seção “Cartões”.\n\nDepois acesse o item “Configurações” e, em seguida, selecione “Aviso viagem”.\n\nAgora é só ativar o aviso viagem e aproveitar! \n\nAh! Você pode ativar ou desativar o aviso viagem a qualquer momento \uD83D\uDE09"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_CARTAOORBIBANK_DEPOSITY",
+    "messages": {
+      "texts": [
+        "String, para colocar dinheiro na sua conta do Orbi Bank primeiro você precisa criar a sua chave Pix. \n\nDepois é só você fazer um Pix para a sua conta com o valor desejado \uD83D\uDE09"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_CARTAOORBIBANK_PHYSICALCARD_THROUGH_APP",
+    "messages": {
+      "texts": [
+        "String, para solicitar uma segunda via do cartão do Orbi Bank é preciso entrar em contato com o nosso Serviço de Atendimento ao Consumidor (SAC).\n\nAh! O telefone do nosso SAC é: ☎ 0800 600 6601. \n\nO atendimento é 24 horas, todos os dias \uD83D\uDCAA"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  },
+  {
+    "type": "MESSAGE_FAQ_ORBI_CARTAOORBIBANK_PHYSICALCARD_THROUGH_APP",
+    "messages": {
+      "texts": [
+        "String, para emitir o informe de rendimentos é simples e basta acessar o menu “Conta” aqui no nosso app.\n\nDepois acesse o item “Minha conta” e, em seguida, selecione “Informe de Rendimentos”.\n\nAí é só escolher o “Ano base”, que você deseja consultar o informe de rendimentos, e selecionar “Consultar”.\n\nProntinho! Você terá o informe de rendimentos da sua conta do Orbi Bank na palma da sua mão \uD83D\uDE09"
+      ],
+      "awaits":[],
+      "variations": {
+        "texts": [],
+        "image": ""
+      },
+      "menu": {
+        "texts": [],
+        "variations": [],
+        "buttons": []
+      }
+    }
+  }
+]

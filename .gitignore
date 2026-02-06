@@ -1,0 +1,5 @@
+.idea/vcs.xml
+target/
+.idea/
+functional-tests-frontend.iml
+screenshot/
